@@ -13,7 +13,7 @@ Probably one of the most useful features of SNUtils is the ability to quickly lo
 
 If you've ever opened a record in a new tab, you may notice the top navigation menu disappears. This can make it annoying to navigate elsewhere in the platform; if you type `/pop` in the slashcommand menu, your tab will refresh with the navigation menu up top.
 
-Fortunately, there's also a way to force the top navigation menu to always load, by updating your preferences. If you go to **Preferences > Display > Always show top navigation**, and turn the slider on, you won't need to use /pop anymore. 
+Fortunately, there's also a way to force the top navigation menu to always load in the Next UI by updating your preferences. If you go to **Preferences > Display > Always show top navigation**, and turn the slider on, you won't need to use /pop anymore. 
 
 ![image](https://github.com/jcmings/sn/assets/173635519/f2e1fb0c-705d-4cc6-8cbe-1b36bd0a753b)
 
