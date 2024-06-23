@@ -19,7 +19,7 @@ Fortunately, there's also a way to force the top navigation menu to always load,
 
 ## **Double-clicking or using `/tn` to show field names**
 
-No more are the days of going to the table structure or right-clicking and "Show"ing on a field to find column names, table names, or field values. Use -the `/tn` slashcommand or double-click on whitespace (or sometimes you have to double-click on the header of a record) to quickly see these values.
+No more are the days of going to the table structure or right-clicking and "Show"ing on a field to find column names, table names, or field values. Use the `/tn` slashcommand or double-click on whitespace (or sometimes you have to double-click on the header of a record) to quickly see these values.
 
 ![image](https://github.com/jcmings/sn/assets/173635519/f03e6fc0-8ffc-4602-b627-301c697f7273)
 
