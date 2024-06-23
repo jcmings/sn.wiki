@@ -37,6 +37,6 @@ I struggled with finding out how to create my own custom slash commands, so if y
 If you've ever used Studio, you can know that you can code search right in there. Using the built-in `/code` command will launch you into a code search with whatever query you include. This makes finding logs or specific bits of code easy.
 
 
-
+## What else?
 
 There are a ton of other commands that I haven't even uncovered yet... I highly encourage you to check out the docs and create some of your own.
