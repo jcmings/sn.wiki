@@ -4,7 +4,7 @@ If you haven't already, I would highly encourage you to install [SNUtils](https:
 
 Here are a few of my favorite features:
 
-## **The ability to search sys_id's**
+## **The ability to search sys_id's **
 
 Probably one of the most useful features of SNUtils is the ability to quickly locate what record a sys_id is associated with. Simply by typing `/sys_id`, you can easily locate the record in question. This makes troubleshooting a breeze.
 ![image](https://github.com/jcmings/sn/assets/173635519/ec0a0a13-77f7-4e33-965d-1f9d0145cd80)
