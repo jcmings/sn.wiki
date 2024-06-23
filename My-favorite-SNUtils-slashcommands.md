@@ -24,6 +24,7 @@ No more are the days of going to the table structure or right-clicking and "Show
 ![image](https://github.com/jcmings/sn/assets/173635519/f03e6fc0-8ffc-4602-b627-301c697f7273)
 
 **Bonus tip:** this also makes identifying UI Actions easier -- you'll notice `?`s appear next to UI Actions. Click on it to be taken directly to the UI Action record. 
+
 **Bonus tip #2:** Double-click on a column label to see information about the field such as its type, name, value, and easily copy the value. If you're on a choice field, this will also show you all of your options with their respective values.
 
 ## **Custom slash commands**
