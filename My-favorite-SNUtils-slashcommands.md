@@ -29,7 +29,7 @@ No more are the days of going to the table structure or right-clicking and "Show
 
 ## **Custom slash commands**
 
-You can also create custom slash commands to quickly navigate to whatever pages you want. I've used this to quickly hop to different tables, like Assignment Rules (using my custom command, `/ar`), HR Services (`/hrs`), or more. You can customize these to pass certain views, search certain fields (I've set up my Assignment Rules command to search the `name` column automatically, so I can type `/ar VIP` to find all records that have a name starting with VIP), and more.
+You can also create custom slash commands to quickly navigate to whatever pages you want. I've used this to quickly hop to different tables, like Assignment Rules (using my custom command `/ar`), HR Services (`/hrs`), or more. You can customize these to pass certain views, search certain fields (I've set up my Assignment Rules command to search the `name` column automatically, so I can type `/ar VIP` to find all records that have a name starting with VIP), and more.
 
 I struggled with finding out how to create my own custom slash commands, so if you're in the same boat, here's the how-to: simply click your extensions menu in the top of your browser window, and then click on SNUtils. This will open a little window where you can enter your own and read more about what comes out-of-the-box.
 
