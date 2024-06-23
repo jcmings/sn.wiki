@@ -5,10 +5,12 @@ If you haven't already, I would highly encourage you to install [SNUtils](https:
 Here are a few of my favorite features:
 
 **The ability to search sys_id's **
+
 Probably one of the most useful features of SNUtils is the ability to quickly locate what record a sys_id is associated with. Simply by typing `/sys_id`, you can easily locate the record in question. This makes troubleshooting a breeze.
 ![image](https://github.com/jcmings/sn/assets/173635519/ec0a0a13-77f7-4e33-965d-1f9d0145cd80)
 
 **The /pop command**
+
 If you've ever opened a record in a new tab, you may notice the top navigation menu disappears. This can make it annoying to navigate elsewhere in the platform; if you type `/pop` in the slashcommand menu, your tab will refresh with the navigation menu up top.
 
 Fortunately, there's also a way to force the top navigation menu to always load, by updating your preferences. If you go to **Preferences > Display > Always show top navigation**, and turn the slider on, you won't need to use /pop anymore. 
@@ -16,6 +18,7 @@ Fortunately, there's also a way to force the top navigation menu to always load,
 ![image](https://github.com/jcmings/sn/assets/173635519/f2e1fb0c-705d-4cc6-8cbe-1b36bd0a753b)
 
 **Double-clicking or using `/tn` to show field names**
+
 No more are the days of going to the table structure or right-clicking and "Show"ing on a field to find column names, table names, or field values. Use -the `/tn` slashcommand or double-click on whitespace (or sometimes you have to double-click on the header of a record) to quickly see these values.
 
 ![image](https://github.com/jcmings/sn/assets/173635519/f03e6fc0-8ffc-4602-b627-301c697f7273)
@@ -24,11 +27,13 @@ Bonus tip: this also makes identifying UI Actions easier -- you'll notice `?`s a
 Bonus tip #2: Double-click on a column label to see information about the field such as its type, name, value, and easily copy the value. If you're on a choice field, this will also show you all of your options with their respective values.
 
 **Custom slash commands**
+
 You can also create custom slash commands to quickly navigate to whatever pages you want. I've used this to quickly hop to different tables, like Assignment Rules (using my custom command, `/ar`), HR Services (`/hrs`), or more. You can customize these to pass certain views, search certain fields (I've set up my Assignment Rules command to search the `name` column automatically, so I can type `/ar VIP` to find all records that have a name starting with VIP), and more.
 
 I struggled with finding out how to create my own custom slash commands, so if you're in the same boat, here's the how-to: simply click your extensions menu in the top of your browser window, and then click on SNUtils. This will open a little window where you can enter your own and read more about what comes out-of-the-box.
 
 **Code search with `/code`**
+
 If you've ever used Studio, you can know that you can code search right in there. Using the built-in `/code` command will launch you into a code search with whatever query you include. This makes finding logs or specific bits of code easy.
 
 
