@@ -1,4 +1,11 @@
 Welcome to my ServiceNow wiki page. Here, I'll post topics that I find interesting and want to spread awareness about. 
 
 
-**Check out my posts over on the right sidebar --->**
+**My posts, in no particular order (you can find more over in the sidebar ----> )**
+* [My favorite SNUtils slashcommands](https://github.com/jcmings/sn/wiki/My-favorite-SNUtils-slashcommands)
+* [Built‐in commands (cancel_my_transaction.do and cache.do)](https://github.com/jcmings/sn/wiki/Built%E2%80%90in-commands-(cancel_my_transaction.do-and-cache.do))
+* [Troubleshooting with built‐in debug tools](https://github.com/jcmings/sn/wiki/Troubleshooting-with-built%E2%80%90in-debug-tools)
+
+
+**Upcoming posts**
+* Communicating between Service Portal widgets: understanding $emit and $broadcast
