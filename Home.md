@@ -5,7 +5,7 @@ Welcome to my ServiceNow wiki page. Here, I'll post topics that I find interesti
 * [My favorite SNUtils slashcommands](https://github.com/jcmings/sn/wiki/My-favorite-SNUtils-slashcommands)
 * [Built‐in commands (cancel_my_transaction.do and cache.do)](https://github.com/jcmings/sn/wiki/Built%E2%80%90in-commands-(cancel_my_transaction.do-and-cache.do))
 * [Troubleshooting with built‐in debug tools](https://github.com/jcmings/sn/wiki/Troubleshooting-with-built%E2%80%90in-debug-tools)
-* [Next UI ‐ showing search bar in list view, always](https://github.com/jcmings/sn/wiki/Next-UI-%E2%80%90-showing-search-bar-in-list-view,-always)
+* [Next UI ‐ showing the search bar in list view, always](https://github.com/jcmings/sn/wiki/Next-UI-%E2%80%90-showing-the-search-bar-in-list-view,-always)
 
 
 **Upcoming posts**
