@@ -10,3 +10,4 @@ Welcome to my ServiceNow wiki page. Here, I'll post topics that I find interesti
 
 **Upcoming posts**
 * Communicating between Service Portal widgets: understanding $emit and $broadcast
+* The power of GraphQL: optimizing performance
