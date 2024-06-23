@@ -9,7 +9,7 @@ Here are a few of my favorite features:
 Probably one of the most useful features of SNUtils is the ability to quickly locate what record a sys_id is associated with. Simply by typing `/sys_id`, you can easily locate the record in question. This makes troubleshooting a breeze.
 ![image](https://github.com/jcmings/sn/assets/173635519/ec0a0a13-77f7-4e33-965d-1f9d0145cd80)
 
-## **The /pop command**
+## **The `/pop` command**
 
 If you've ever opened a record in a new tab, you may notice the top navigation menu disappears. This can make it annoying to navigate elsewhere in the platform; if you type `/pop` in the slashcommand menu, your tab will refresh with the navigation menu up top.
 
