@@ -42,6 +42,8 @@ Check out the code for each of the widgets below.
 ### Widget One code
 
 **HTML:**
+* We use `ng-model` to define our input boxes and be able to access them in the client controller
+* We call the `sendOverInfo()` function using an `ng-click` of the button
 ```
 <div class="panel panel-default panel-body m-t m-b">
   <h1>This is the sending widget </h1>
@@ -60,6 +62,10 @@ Check out the code for each of the widgets below.
 ```
 
 **Client controller** -- note how we are passing both `$scope` and `$rootScope` into the parameters at the top:
+* In our `sendOverInfo()` function, we capture the inputs of our `ng-model` by using using `$scope` and the ng-model's name (`firstNameBox` or `lastNameBox`) and store them as properties in the `infoObject` object
+* Then, we **broadcast** our data using `$rootScope.$broadcast`, the name of our event (**sendingInfo** -- it can be whatever you want), and the object we're passing through (`infoObject`)
+* After that, we clear the input boxes to allow for new entries
+* We also `console.log` a success message for testing purposes
 
 ```
 api.controller=function($scope, $rootScope) {
@@ -87,6 +93,8 @@ My server script and CSS are untouched and empty.
 
 ### Widget Two code
 **HTML:**
+* We have our table which is set up to `ng-repeat` each item in our array
+* We access the items in our array using `{{item.first}}` or `{{item.last}}`
 ```
 <div class="panel panel-default panel-body m-t m-b">
   <h1>This is the receiving widget </h1>
@@ -110,6 +118,10 @@ My server script and CSS are untouched and empty.
 ```
 
 **Client controller** -- noting the same usage of `$scope` and `$rootScope` here as well:
+* Here, we are listening for the broadcast of the **sendingInfo** event by using `$rootScope.$on` -- noting that the event name has to match the event we broadcasted in **Widget One**
+* When that event gets received, we push `infoObject.first_name` and `infoObject.last_name` into our array with the properties `first` and `last`
+* Note that we declare our array outside of the receiver so it doesn't reset every time we receive data
+* We're also `console.log`ing a success message for testing at the top of our receiver function
 
 ```
 api.controller=function($scope, $rootScope) {
@@ -132,6 +144,7 @@ api.controller=function($scope, $rootScope) {
 ```
 
 And lastly, **CSS** for our table:
+* Just some styling for our table to make it look a little cleaner... thanks ChatGPT!
 ```
 table {
   width: 100%; /* Set the width of the table to fill its parent element */
@@ -151,3 +164,7 @@ th {
   background-color: #f2f2f2; /* Set a background color for the table headers */
 }
 ```
+
+***
+
+Hopefully this makes understanding widget communication a little bit easier. ChatGPT was a great help to me in explaining how this all works in order for me to write this guide. If you're still struggling, I'd recommend asking Chat to ELI5 how it all works.
