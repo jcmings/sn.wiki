@@ -11,3 +11,4 @@ Welcome to my ServiceNow wiki page. Here, I'll post topics that I find interesti
 **Upcoming posts**
 * The power of GraphQL: optimizing performance
 * Reporting on metrics
+* The importance of keeping good documentation
