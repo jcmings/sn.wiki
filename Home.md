@@ -12,3 +12,6 @@ Welcome to my ServiceNow wiki page. Here, I'll post topics that I find interesti
 * The power of GraphQL: optimizing performance
 * Reporting on metrics
 * The importance of keeping good documentation
+* Breaking down how SLAs work
+* Mass-posting comments from a dashboard
+* User and HR Criteria for Service Catalog items
