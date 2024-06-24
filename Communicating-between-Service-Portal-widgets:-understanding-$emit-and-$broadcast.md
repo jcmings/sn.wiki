@@ -35,7 +35,7 @@ For this example, I have two input boxes in one widget, and a table in the other
 
 In our first widget, on the left, which I'll call **Widget One**, we're capturing the user's inputs in an object we created called `infoObject` (this will all make more sense when we take a look at the code under the hood). `infoObject` has two properties: `first_name` and `last_name`. When we click the button **Send Over Info**, we send over the `infoObject` to the widget on the right ("**Widget Two**").
 
-**Widget Two** receives the `infoObject` with the `first_name` and `last_name` properties and pushes the data into an array. The HTML of the table is set up to display every object in the array by using a `ng-repeat`. So for each object we send over, we'll see that display in the table.
+**Widget Two** receives the `infoObject` with the `first_name` and `last_name` properties and pushes the data into an array. The HTML of the table is set up to display every object in the array by using an `ng-repeat`. So for each object we send over, we'll see that display in the table.
 
 Check out the code for each of the widgets below. 
 
