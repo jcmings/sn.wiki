@@ -54,7 +54,7 @@ Adding the criteria we just created to a catalog item is very simple. Simply nav
 
 ### Not Available For
 
-You may also notice a **Not Available For** related list. This functions in the exact opposite manner than the **Available For** list does; if you specify a criteria in this list, it will prevent users who meet that criteria form seeing the catalog item. 
+You may also notice a **Not Available For** related list. This functions in the exact opposite manner than the **Available For** list does; if you specify a criteria in this list, it will prevent users who meet that criteria from seeing that catalog item. 
 
 One thing to note is that the **Not Available For criteria take priority over the Available For criteria**. See an example below, where I've added the same criteria to both lists:
 
