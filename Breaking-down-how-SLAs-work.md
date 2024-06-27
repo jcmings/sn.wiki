@@ -21,7 +21,7 @@ So to start, we'll punch in a few of the defining details:
 ![image](https://github.com/jcmings/sn/assets/173635519/12e88dae-0380-43c5-a3d0-405f39472915)
 * Setting a clear, descriptive **Name**
 * Choosing a **Target** type of **Response**
-* Selecting our **Table**, **Incident [incident]**
+* Selecting our **Table**, **Incident `[incident]`**
 * Setting our **Duration** to **1 hour**; we want P1 incidents acknowledged quickly
 * Setting our **Schedule** as **8-5 weekdays excluding holidays**
 * Leaving other fields in their default values
@@ -82,8 +82,13 @@ And if I move the case _back_ into the **New** status, you'll notice we have a n
 
 I'll also call out the top item in this list, the **Priority 1 resolution (1 hour)** SLA. This is an SLA that comes OOTB with ServiceNow. With that said, before you start configuring SLAs, take a look at what's already out there. Custom SLAs really come in handy if you want to track specific conditions (e.g. how long a specific _Assignment Group_ takes to resolve their portion of a case).
 
+
+## Troubleshooting
+
+If your SLAs aren't working properly, I would suggest looking at your **Business rules** to confirm that none of the OOTB rules on the `task_sla` table have been customized. If that doesn't solve your problem, chances are you have another business rule that's causing problems. You can always **Enable logging** on your SLA record to see what data is captured with each database update. For more information on debugging, check out my post on [troubleshooting with ServiceNow's built‐in debug tools](https://github.com/jcmings/sn/wiki/Troubleshooting-with-built%E2%80%90in-debug-tools).
+
 ***
 
-That's a wrap! I hope this helps you understand SLAs in a bit more detail. If you've still got questions, try playing around in a PDI, or check out the links I shared above. If your SLAs aren't working properly, I would suggest looking at your **Business rules** to confirm that none of the OOTB rules  on the `task_sla` table have been customized. If that doesn't solve your problem, chances are you have another business rule that's causing problems. You can always **Enable logging** on your SLA record to see what data is captured with each database update. For more information on debugging, check out my post on [troubleshooting with ServiceNow's built‐in debug tools](https://github.com/jcmings/sn/wiki/Troubleshooting-with-built%E2%80%90in-debug-tools).
+That's a wrap! I hope this helps you understand SLAs in a bit more detail. If you've still got questions, try playing around in a PDI, or check out the links I shared above. 
  
 
