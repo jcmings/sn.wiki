@@ -7,11 +7,11 @@ Welcome to my ServiceNow wiki page. Here, I'll post topics that I find interesti
 * [Troubleshooting with built‐in debug tools](https://github.com/jcmings/sn/wiki/Troubleshooting-with-built%E2%80%90in-debug-tools)
 * [Next UI ‐ showing the search bar in list view, always](https://github.com/jcmings/sn/wiki/Next-UI-%E2%80%90-showing-the-search-bar-in-list-view,-always)
 * [Communicating between Service Portal widgets: understanding $emit and $broadcast](https://github.com/jcmings/sn/wiki/Communicating-between-Service-Portal-widgets:-understanding-$emit-and-$broadcast)
+* [Breaking down how SLAs work](https://github.com/jcmings/sn/wiki/Breaking-down-how-SLAs-work)
 
 **Upcoming posts**
 * The power of GraphQL: optimizing performance
 * Reporting on metrics
 * The importance of keeping good documentation
-* Breaking down how SLAs work
 * Mass-posting comments from a dashboard
 * User and HR Criteria for Service Catalog items
