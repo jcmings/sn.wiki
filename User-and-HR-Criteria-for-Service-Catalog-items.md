@@ -1,5 +1,3 @@
-**Note: this post is a draft! When it's complete, you'll find a hyperlink in the homepage of my wiki.**
-
 This post will detail how **User Criteria** and **HR Criteria** can be applied to items in the **Service Catalog**. 
 
 ## User Criteria
