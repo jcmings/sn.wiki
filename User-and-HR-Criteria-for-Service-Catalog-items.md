@@ -61,4 +61,4 @@ To use the tool, simply enter a **User** and the **Catalog item** you want to ch
 
 ### How User Criteria are evaluated
 
-Unless you check the **Match all** box on the **User Criteria** record, the system evaluates the conditions as OR conditions. Therefore, if you have both _Finance_ and _Sales_ in the **Department** field, the check will return true if a user is in either of those departments. Similarly, if you have an **Advanced** (scripted) condition that returns true, it will ignore the **Department** evaluation.
+Unless you check the **Match all** box on the **User Criteria** record, the system evaluates the conditions as OR conditions. Therefore, if you have both _Finance_ and _Sales_ in the **Department** field, the check will return true if a user is in either of those departments. If you added an **Advanced** (scripted) condition that returned true, any checks against **Department** would be irrelevant.
