@@ -44,6 +44,22 @@ new sn_hr_core.hr_Criteria().evaluateById("enter_your_HR_criteria_sys_id_here", 
 
 Now, any time you need to expand the definition of your criteria, you can just update **HR Conditions** (don't forget to update the **HR Criteria** name and description if you make relevant changes).
 
+## Applying the criteria to a catalog item
+
+### Available For
+
+Adding the criteria we just created to a catalog item is very simple. Simply navigate to the catalog item, scroll down to the **Available For** related list, and add in your criteria.
+
+![image](https://github.com/jcmings/sn/assets/173635519/b42bced5-f08d-4ebd-8fd5-0987ec2097fe)
+
+### Not Available For
+
+You may also notice a **Not Available For** related list. This functions in the exact opposite manner than the **Available For** list does; if you specify a criteria in this list, it will prevent users who meet that criteria form seeing the catalog item. 
+
+One thing to note is that the **Not Available For criteria take priority over the Available For criteria**. See an example below, where I've added the same criteria to both lists:
+
+![image](https://github.com/jcmings/sn/assets/173635519/be8cb693-1b1d-46b4-8124-7c514554bd4b)
+
 
 ## Testing and troubleshooting
 
@@ -62,3 +78,11 @@ To use the tool, simply enter a **User** and the **Catalog item** you want to ch
 ### How User Criteria are evaluated
 
 Unless you check the **Match all** box on the **User Criteria** record, the system evaluates the conditions as OR conditions. Therefore, if you have both _Finance_ and _Sales_ in the **Department** field, the check will return true if a user is in either of those departments. If you added an **Advanced** (scripted) condition that returned true, any checks against **Department** would be irrelevant.
+
+## Finding all catalog items a criteria is applied to
+
+Because **Available For** and **Not Available For** are related lists, you can't search on those fields from the list view on the `sc_cat_item` table. But what you can do is search their own tables:
+* `sc_cat_item_user_criteria_mtom` (Available For)
+* `sc_cat_item_user_criteria_no_mtom` (Not Available For)
+
+From these lists, you could group on a catalog item or a condition and see where it exists.
