@@ -1,6 +1,6 @@
 
 
-SLAs, or Service Level Agreements, are a critical measurement of response effectiveness and resolution speed. SLAs are used by organizations to measure performance and understand how teams are working. While troubleshooting a few SLAs the other day, I came across a few helpful knowledge articles posted on ServiceNow's KB. If you're interested in learning more after reading my post, I'd recommend checking them out:
+SLAs, or Service Level Agreements, are a critical measurement of response and resolution duration. SLAs are used by organizations to measure performance and understand how efficiently teams are working. While troubleshooting a few SLAs the other day, I came across a few helpful knowledge articles posted on ServiceNow's KB. If you're interested in learning more after reading my post, I'd recommend checking them out:
 * [How SLAs Really Work](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0529411)
 * [Understanding SLA Conditions](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0547356)
 * [SLA condition evaluation](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0547389)
