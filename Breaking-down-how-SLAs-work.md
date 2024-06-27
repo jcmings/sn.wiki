@@ -11,7 +11,7 @@ SLAs are designed to be an evaluation of the **business time** it takes to get s
 
 We know when to start the timer by establishing a **Start condition**, and we know when to end the timer by establishing a **Stop condition**. If we want, we can also set up a **Pause condition**, as well as a **Reset condition** and/or **Cancel condition**. We'll dive into this and an example in the next section.
 
-When the timer has counted up to the **Duration** that we've established for the SLA, it is considered **Breached**. This is an indication that our team did not work fast enough to get-that-something-done. Insights like this are important for leadership as it allows them to re-evaluate and/or restructure teams to try to minimize breaches in the future.
+When the timer has counted up to the **Duration** that we've established for the SLA, it is considered **Breached**. This is an indication that our team did not work fast enough to get-that-something-done. Insights like this are important for leadership as they allow leadership to re-evaluate and/or restructure teams to minimize breaches in the future.
 
 ## Diving in: Setting up SLAs for the first time
 
