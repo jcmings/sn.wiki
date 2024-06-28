@@ -4,9 +4,12 @@ In this series, I'll introduce you to ServiceNow and provide an easy-to-understa
 
 I highly recommend non-technical users also take this quick, on-demand training from ServiceNow titled [Welcome to ServiceNow](https://nowlearning.servicenow.com/lxp/en/now-platform/welcome-to-servicenow?id=learning_course_prev&course_id=2f61d383475cf95890542034846d4307). If this stuff starts to peak your interest, I would point you to the slightly longer on-demand [ServiceNow Administration Fundamentals](https://nowlearning.servicenow.com/lxp/en/now-platform/servicenow-administration-fundamentals-on-demand?id=learning_course_prev&course_id=91e2630b47503d5890542034846d43ac) course next.
 
-This is the first of many posts. This post will introduce you to ServiceNow and get you used to some basic terminology.
+This is the first of many posts. This post will introduce you to ServiceNow and will serve as the main "table of contents" with links to future pages. At the bottom and top of each subsequent article will be a link to another post!
 
-Onward!
+# Series Table of Contents
+1. [Introduction](https://github.com/jcmings/sn/wiki/ServiceNow-Fundamentals-for-the-Average-Joe-%E2%80%90-Introduction) <--- we're here now!
+2. [Glossary](https://github.com/jcmings/sn/wiki/ServiceNow-Fundamentals-for-the-Average-Joe-%E2%80%90-Glossary) 
+
 
 
 # What is ServiceNow
@@ -20,5 +23,5 @@ In many ways, ServiceNow could power each of the situations above, because Servi
 
 ***
 
-> Next post: 
+> Next post in the series:  [Glossary](https://github.com/jcmings/sn/wiki/ServiceNow-Fundamentals-for-the-Average-Joe-%E2%80%90-Glossary)
 
