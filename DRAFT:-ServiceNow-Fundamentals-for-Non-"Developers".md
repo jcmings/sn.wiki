@@ -10,10 +10,10 @@ We'll cover:
 
 
 Simply put, ServiceNow is a database that you can interact with from the "front-end" and the "back-end". It's a collection of records, and the rules behind those records, and the rules behind who can access and interact with those records. It may make more sense if you've ever "submitted a ticket" for something:
-* Have you ever booked a movie ticket online?
-* Have you ever booked a hair appointment online?
-* Have you ever ordered something from Amazon?
+> * Have you ever booked a movie ticket online?
+> * Have you ever booked a hair appointment online?
+> * Have you ever ordered something from Amazon?
 
-In many ways, ServiceNow could power each of the situations above, because at the end of the day, it's a collection of records that require different actions. You fill out a "form" of sorts (picking your movie, picking your showtime, picking your seat), pay, and then you have access to a movie. You select a timeslot from a schedule, you show up and get a haircut. You pick an item from a catalog, and boom, 2 days later it's at your doorstep. 
+In many ways, ServiceNow could power each of the situations above, because at the end of the day, ServiceNow can be the collector and responder for requests. You fill out a "form" of sorts (picking your movie, picking your showtime, picking your seat), pay, and you can walk into the theater. You select a timeslot from a schedule, you show up, and you get a haircut. You pick an item from a catalog, and boom, 2 days later it's at your doorstep. 
 
  
