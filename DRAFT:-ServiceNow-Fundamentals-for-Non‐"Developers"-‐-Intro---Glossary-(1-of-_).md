@@ -90,3 +90,5 @@ Front end, back end, list view, table view, value, label, column, record ("row")
 
 Later: modules and application menus, within the filter navigator; using .list and .do,
 From-list-view filtering (show matching, filter out)
+Personalizing your own lists
+Making favorites and editing favorites list
