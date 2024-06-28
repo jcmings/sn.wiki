@@ -44,7 +44,7 @@ This is the menu you interact with to open tables and pages in the back-end. You
 
 ![image](https://github.com/jcmings/sn/assets/173635519/7ebc8419-c9a9-4486-8fbb-208298be0924)
 
-### Common notation 
+### Related: Common notation
 If you see someone type text in the notation **All > User Administration > Departments**, they are providing you with a navigational path. That statement indicates that you should browse through the **All folder**, then the **User Administration folder**, and then click on **Departments** in your **Filter navigator**.
 
 ![image](https://github.com/jcmings/sn/assets/173635519/3da94030-5d89-4555-a3f5-0d39b6026fef)
@@ -63,19 +63,25 @@ In the back-end, the page displaying all of the records in a table. For example,
 ### `Filters` / `Filtering`
 I don't know how to describe this word without using it, so I'll give an example. You have 10 users on the **User `[sys_user]`** table. You only want to see users with the first name Jackson. So you apply a filter onto your list to remove other users from your view. Voila. Filter.
 
-![image](https://github.com/jcmings/sn/assets/173635519/9563c1dc-4ca1-468f-84d2-c934ff361c2d)
+![image](https://github.com/jcmings/sn/assets/173635519/fb0c68cf-393d-41e3-87fe-90f4c853a1cf)
 
 
 ### `Column` / `Field`
 Refers to a specific data point on your record. From the table view, because of how tables are columns and rows, this is called a **column**. From the form view, this may be called a **field**. **First name** is a column on the **User `[sys_user]`** table. As is **Email**. When you're looking at the form view, you may see this called the "Email field," for example.
 
+
+
 ***
+
+> Next post: 
 
 ***
 
 
 LATER:
 
+
+Working in tables, personalizing list, grouping, show matching, filter out.
 
 ### `Display Value` / `Label`
 What you see in front of your eyes in a column. This is usually the "pretty" display of a value in a database. For example, in the **User `[sys_user]`** table, the column **First name** is displays to you as **First name**. 
