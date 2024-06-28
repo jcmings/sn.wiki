@@ -129,7 +129,7 @@ If you followed my pro-tip in the personalize list section, you'll be able to ed
 
 ## Sometimes, you just need more info
 
-Sometimes, you can't do it all from the list view. And that's okay! If you click on the farthest-left field value (**abel.tuter**'s username, in the screenshot below), you can open the case. But if you hover over his row, you'll also see a little `(i)` icon appear, which allows you to preview some information in his record:
+Sometimes, you can't do it all from the list view. And that's okay! If you click on the farthest-left field value (**abel.tuter**'s username, in the screenshot below), you can open that record. Also, if you hover over the row, you'll also see a little `(i)` icon appear, which allows you to preview some information in the record:
 
 ![image](https://github.com/jcmings/sn/assets/173635519/0190867a-2de9-4447-999e-aef1e4dca260)
 
