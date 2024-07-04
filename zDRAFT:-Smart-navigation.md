@@ -14,7 +14,7 @@ This becomes super handy as you get more familiar with the platform. In time, yo
 
 ## Jump right to a table with `.list`
 
-If you know the value of your table -- for example **User `[sys_user]`**, you can simply type the table value into your filter navigator with `.list` appended to get there. Instead of having to search for User and navigate through the **User Administration** application menu (what's an application menu? Don't worry, we'll get there!) or click and scroll through your favorites, use this tip!
+If you know the value of your table -- for example **User `[sys_user]`**, you can simply type the table value into your filter navigator with `.list` appended to get there. Instead of having to search for User and navigate through the **User Administration** application menu (what's an application menu? Don't worry, we'll get there!) or click and scroll through your favorites, use this navigation hack!
 
 > Insert picture
 
