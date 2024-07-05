@@ -30,12 +30,4 @@ In this series, I'll introduce you to ServiceNow and provide an easy-to-understa
 * Mass-posting comments from a dashboard
 
 
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-X7G3P9YDPW"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-X7G3P9YDPW');
-</script>
+![GA](https://www.google-analytics.com/mp/collect?measurement_id=G-X7G3P9YDPW&api_secret=CA88tvYVQWSPJtTCafj8rA&client_id=555&dp=%2Fsn%2Fwiki)
