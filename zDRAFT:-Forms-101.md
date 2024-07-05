@@ -4,7 +4,7 @@
 
 # Forms 101
 
-Forms are pretty self-explanatory. You can control what fields different users see using different **views**. In this post, we'll go through the basics of forms.
+Forms are pretty self-explanatory. You can control what fields different users see using different **views**. In this post, we'll go through the basics of forms. This is a long post because there's a lot to cover, so feel free to use the sidebar to find specific sub-topics, but trust me, the post in its entirety covers what you'll want to know with respect to forms in ServiceNow.
 
 ## The hamburger menu
 
@@ -57,6 +57,21 @@ You probably won't use this functionality much, if at all. I have almost never c
 Some records allow you to view the **History** of a record in a Calendar or List format. In many instances, this functionality is disabled or at least limited for the fulfiller. A similar history is displayed in the **Activity Stream**, something we'll cover a little bit later on in this post.
 
 ### Reload form
+
+Instead of clicking your browser's refresh button, you can use this option to refresh your form.
+
+## Asynchronous changes to a form you're viewing
+
+![image](https://github.com/jcmings/sn/assets/173635519/fb2b90fe-face-4155-a325-024e595c3b92)
+
+If you see a little heart-beat icon appear next to a field, it means that someone else has changed the value of that field while you're viewing the record. In other words, the change has happened asynchronously (at the same time).
+
+## Seeing when someone else is viewing the same record
+
+If someone else is actively viewing a record that you're viewing, you'll see an icon appear in the top-right of the form header with the user's profile photo. If the user doesn't have a profile photo, you'll see their initials encompassed in a circle. This may be the case if you are viewing a record that a customer is also looking at on their end. (For example, if you are a fulfiller working on an **Incident`[incident]`** record, and a customer is looking at the record from their perspective at the same time, you'll see this indicator.)
+
+![image](https://github.com/jcmings/sn/assets/173635519/c63ff616-b0c5-437c-b222-d865341768ed)
+
 
 Right-click Showing fields - and then stUtils you can double click
 Changing the views
