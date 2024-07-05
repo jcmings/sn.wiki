@@ -1,5 +1,4 @@
-> Previous post in the series: [Introduction](https://github.com/jcmings/sn/wiki/ServiceNow-Fundamentals-for-the-Average-Joe-%E2%80%90-Introduction)
-
+> Previous post in the series: [Table View 101](https://github.com/jcmings/sn/wiki/ServiceNow-Fundamentals-for-the-Average-Joe-%E2%80%90-Table-View-101)
 ***
 
 # Forms 101
@@ -165,4 +164,4 @@ The **Activity Stream** also captures the **comments** and **work notes** posted
 
 ***
 
-> Next post in the series: TBD
+> Next post in the series: 
