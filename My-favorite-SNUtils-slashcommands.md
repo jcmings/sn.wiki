@@ -17,6 +17,10 @@ Fortunately, there's also a way to force the top navigation menu to always load 
 
 ![image](https://github.com/jcmings/sn/assets/173635519/f2e1fb0c-705d-4cc6-8cbe-1b36bd0a753b)
 
+## Opening table config with `/-t`
+
+Type in `/-t` when viewing any record to be taken to the configuration record for the table. If you're on the **User `[sys_user]`** table, for example, this action will take you to view the `[sys_db_object]` record of the table -- where you can modify columns, controls, application access, and more.
+
 ## **Double-clicking or using `/tn` to show field names**
 
 No more are the days of going to the table structure or right-clicking and "Show"ing on a field to find column names, table names, or field values. Use the `/tn` slashcommand or double-click on whitespace (or sometimes you have to double-click on the header of a record) to quickly see these values.
