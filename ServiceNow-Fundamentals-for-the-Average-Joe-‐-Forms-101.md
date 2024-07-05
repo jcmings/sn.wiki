@@ -164,4 +164,4 @@ The **Activity Stream** also captures the **comments** and **work notes** posted
 
 ***
 
-> Next post in the series: 
+> Next post in the series: [Favorites](https://github.com/jcmings/sn/wiki/ServiceNow-Fundamentals-for-the-Average-Joe-%E2%80%90-Favorites)
