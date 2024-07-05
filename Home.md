@@ -30,4 +30,4 @@ In this series, I'll introduce you to ServiceNow and provide an easy-to-understa
 * Mass-posting comments from a dashboard
 
 
-![Google Analytics](https://www.google-analytics.com/collect?v=1&t=pageview&tid=G-X7G3P9YDPW&cid=555&dp=%2FHome)
+![Google Analytics](https://www.google-analytics.com/collect?v=1&t=pageview&tid=G-X7G3P9YDPW&cid=555&dp=%2Fwiki)
