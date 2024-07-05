@@ -9,7 +9,10 @@ This is the first of many posts. This post will introduce you to ServiceNow and 
 # Series Table of Contents
 1. [Introduction](https://github.com/jcmings/sn/wiki/ServiceNow-Fundamentals-for-the-Average-Joe-%E2%80%90-Introduction) <--- we're here now!
 2. [Glossary](https://github.com/jcmings/sn/wiki/ServiceNow-Fundamentals-for-the-Average-Joe-%E2%80%90-Glossary) 
-
+3. [Table View 101](https://github.com/jcmings/sn/wiki/ServiceNow-Fundamentals-for-the-Average-Joe-%E2%80%90-Table-View-101)
+4. [Forms 101](https://github.com/jcmings/sn/wiki/ServiceNow-Fundamentals-for-the-Average-Joe-%E2%80%90-Forms-101)
+5. [Favorites](https://github.com/jcmings/sn/wiki/ServiceNow-Fundamentals-for-the-Average-Joe-%E2%80%90-Favorites)
+6. [Smart Navigation](https://github.com/jcmings/sn/wiki/ServiceNow-Fundamentals-for-the-Average-Joe-%E2%80%90-Smart-Navigation)
 
 
 # What is ServiceNow
