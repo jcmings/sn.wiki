@@ -56,4 +56,4 @@ Refers to a specific data point on your record. From the table view, because of 
 
 ***
 
-> Next post in the series: TBD
+> Next post in the series: [Table View 101](https://github.com/jcmings/sn/wiki/ServiceNow-Fundamentals-for-the-Average-Joe-%E2%80%90-Table-View-101)
