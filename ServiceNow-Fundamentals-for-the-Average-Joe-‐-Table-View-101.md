@@ -140,4 +140,4 @@ ServiceNow has a [great YouTube video](https://www.youtube.com/watch?v=nTM6qGOYX
 
 ***
 
-> Next post in series: TBD
+> Next post in series: [Forms 101](https://github.com/jcmings/sn/wiki/ServiceNow-Fundamentals-for-the-Average-Joe-%E2%80%90-Forms-101)
