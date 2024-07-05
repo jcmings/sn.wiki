@@ -1,4 +1,4 @@
-> Previous post in the series: 
+> Previous post in the series: [Forms 101](https://github.com/jcmings/sn/wiki/ServiceNow-Fundamentals-for-the-Average-Joe-%E2%80%90-Forms-101/)
 
 ***
 
@@ -38,4 +38,4 @@ If you don't like the label, icon, or icon color that's assigned to one of your 
 
 ***
 
-> Next post in series: TBD
+> Next post in series: [Smart Navigation](https://github.com/jcmings/sn/wiki/ServiceNow-Fundamentals-for-the-Average-Joe-%E2%80%90-Smart-Navigation)
