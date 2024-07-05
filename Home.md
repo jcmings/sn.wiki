@@ -9,7 +9,10 @@ In this series, I'll introduce you to ServiceNow and provide an easy-to-understa
 
 1. [ServiceNow Fundamentals for the Average Joe - Introduction](https://github.com/jcmings/sn/wiki/ServiceNow-Fundamentals-for-the-Average-Joe-%E2%80%90-Introduction)
 2. [ServiceNow Fundamentals for the Average Joe - Glossary](https://github.com/jcmings/sn/wiki/ServiceNow-Fundamentals-for-the-Average-Joe-%E2%80%90-Glossary)
-
+3. [ServiceNow Fundamentals for the Average Joe - Table View 101](https://github.com/jcmings/sn/wiki/ServiceNow-Fundamentals-for-the-Average-Joe-%E2%80%90-Table-View-101)
+4. [ServiceNow Fundamentals for the Average Joe - Forms 101](https://github.com/jcmings/sn/wiki/ServiceNow-Fundamentals-for-the-Average-Joe-%E2%80%90-Forms-101)
+5. [ServiceNow Fundamentals for the Average Joe - Favorites](https://github.com/jcmings/sn/wiki/ServiceNow-Fundamentals-for-the-Average-Joe-%E2%80%90-Favorites)
+6. [ServiceNow Fundamentals for the Average Joe - Smart Navigation](https://github.com/jcmings/sn/wiki/ServiceNow-Fundamentals-for-the-Average-Joe-%E2%80%90-Smart-Navigation)
 
 ### **More advanced? Check these out:**
 * [My favorite SNUtils slashcommands](https://github.com/jcmings/sn/wiki/My-favorite-SNUtils-slashcommands)
