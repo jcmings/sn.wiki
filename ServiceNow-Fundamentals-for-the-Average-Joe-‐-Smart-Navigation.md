@@ -1,4 +1,4 @@
-> Previous post in the series: 
+> Previous post in the series: [Favorites](https://github.com/jcmings/sn/wiki/ServiceNow-Fundamentals-for-the-Average-Joe-%E2%80%90-Favorites)
 
 ***
 
