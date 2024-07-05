@@ -18,6 +18,8 @@ If you know the value of your table -- for example **User `[sys_user]`**, you ca
 
 ![image](https://github.com/jcmings/sn/assets/173635519/ca0d01f6-1149-4461-a8ec-b1508add3ee2)
 
+**Note:** If you're trying to navigate directly through the URL, rather than the filter navigator, you'll have to append `_list.do` to your table name. See the first screenshot (with the table name highlighted) for an example.
+
 ## Quickly create a record with `.do`
 
 Sometimes you have a need to quickly create a record. Usually, you'd do this by clicking the **New** button at the top right of most list views. You can  also do this by appending `.do` to your table value, similar to how we use `.list` above.
