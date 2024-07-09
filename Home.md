@@ -29,5 +29,3 @@ In this series, I'll introduce you to ServiceNow and provide an easy-to-understa
 * The importance of keeping good documentation
 * Mass-posting comments from a dashboard
 
-
-![GA](https://www.google-analytics.com/mp/collect?measurement_id=G-X7G3P9YDPW&api_secret=CA88tvYVQWSPJtTCafj8rA&client_id=555&dp=%2Fsn%2Fwiki)
