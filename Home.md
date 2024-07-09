@@ -1,6 +1,6 @@
 # Welcome to my brain dump
 
-Welcome to my ServiceNow wiki page. Here, I'll post topics that I find interesting and want to spread awareness about. 
+Welcome to my ServiceNow wiki page. Here, I'll post topics that I find interesting and want to spread awareness about. I'd encourage you to also check out my personal website at [jacksoncummings.com](https://jacksoncummings.com).
 
 
 ### **New to ServiceNow? Start here:**
