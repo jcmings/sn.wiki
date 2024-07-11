@@ -4,6 +4,13 @@ If you haven't already, I would highly encourage you to install [SNUtils](https:
 
 Here are a few of my favorite features:
 
+## Dot-walking in Personalize List
+
+I just figured out how to make this work, and I'm so excited at how much easier this will make my life. With SNUtils, you can dot-walk into fields when personalizing a list view. Simply double-click after you open the **Personalize List** menu (or type `/tn`) and you'll have the option to type in whatever field value you want:
+
+![image](https://github.com/jcmings/sn/assets/173635519/f7ec1f07-4fc0-41d5-aeb0-c31517f75952)
+
+
 ## **The ability to search sys_id's**
 
 Probably one of the most useful features of SNUtils is the ability to quickly locate what record a sys_id is associated with. Simply by typing `/sys_id`, you can easily locate the record in question. This makes troubleshooting a breeze.
