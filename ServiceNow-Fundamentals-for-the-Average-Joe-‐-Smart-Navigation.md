@@ -28,4 +28,4 @@ Sometimes you have a need to quickly create a record. Usually, you'd do this by 
 
 ***
 
-> Next post in series: TBD
+> Next post in series: [Dot-walking](https://github.com/jcmings/sn/wiki/ServiceNow-Fundamentals-for-the-Average-Joe-%E2%80%90-Dot%E2%80%90walking)
