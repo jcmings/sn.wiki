@@ -52,7 +52,7 @@ If you are on a list/table view, simply go to **Configure > List Layout** to upd
 
 If you want to apply these changes to a **personalized list**, you'll need [SNUtils](https://github.com/jcmings/sn/wiki/My-favorite-SNUtils-slashcommands). This is actually a really neat feature; you can double-click on your personalize list form and then just type in the value of the field you want to see. Check it out:
 
-![image](https://github.com/jcmings/sn/assets/173635519/f8d680e4-0acc-40b3-840a-4238408b5ec8)
+![image](https://github.com/jcmings/sn/assets/173635519/b2510fbe-f234-44d3-af5c-9a3e5b66471b)
 
 
 ## These changes are global
