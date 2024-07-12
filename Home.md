@@ -23,6 +23,7 @@ In this series, I'll introduce you to ServiceNow and provide an easy-to-understa
 * [Communicating between Service Portal widgets: understanding $emit and $broadcast](https://github.com/jcmings/sn/wiki/Communicating-between-Service-Portal-widgets:-understanding-$emit-and-$broadcast)
 * [Breaking down how SLAs work](https://github.com/jcmings/sn/wiki/Breaking-down-how-SLAs-work)
 * [User and HR Criteria for Service Catalog items](https://github.com/jcmings/sn/wiki/User-and-HR-Criteria-for-Service-Catalog-items)
+* [Clutch functionality: Force to Update Set](https://github.com/jcmings/sn/wiki/Clutch-functionality:-Force-to-Update-Set)
 
 **Upcoming posts**
 * The power of GraphQL: optimizing performance
