@@ -85,7 +85,9 @@ There are a ton of different and more complex functions that are supported with 
 # Opening the door
 
 
-We found our Jackson Cummings' above in the **Opening the window** section. We've realized that we only want the Jackson in the Sales department, so we've updated our code to look like this (note that the sys_id of the department field is passed through after I copied my encoded query from the breadcrumbs):
+We found our Jackson Cummings' above in the **Opening the window** section. Up there, we just took a peek at the records that were returned. We didn't actually take any action. In this section, we will. But first...
+
+We've realized that we only want the Jackson in the Sales department, so we've updated our code to look like this (note that the sys_id of the department field is passed through after I copied my encoded query from the breadcrumbs):
 
 ```
 [1] var user = new GlideRecord('sys_user');
