@@ -85,8 +85,59 @@ There are a ton of different and more complex functions that are supported with 
 
 # Opening the door
 
+
+We found our Jackson Cummings' above in the **Opening the window** section. We've realized that we only want the Jackson in the Sales department, so we've updated our code to look like this (note that the sys_id of the department field is passed through after I copied my encoded query from the breadcrumbs):
+
+```
+[1] var user = new GlideRecord('sys_user');
+[2] user.addEncodedQuery('first_name=Jackson^last_name=Cummings^department=221db0edc611228401760aec06c9d929');
+[3] user.query();
+[4] while (user.next()) {
+[5] gs.info(user.department);
+[6] }
+```
+
+But now what? We've opened the window, and it's time to open the door. We want to make changes to this record. So let's hop into a real-world use case below.
+
 ## Real-world use case and example 
 
+For this use case, we want to update the Title field (on the **User `[sys_user]`** table) for any Jackson Cummings' in the Sales department. We'll set the Title of these users to "Sales Analyst." So let's update our code:
+
+```
+[1] var user = new GlideRecord('sys_user');
+[2] user.addEncodedQuery('first_name=Jackson^last_name=Cummings^department=221db0edc611228401760aec06c9d929');
+[3] user.query();
+[4] while (user.next()) {
+[5] user.setValue('title', 'Sales Analyst');
+[6] user.update();
+[7] }
+```
+
+Instead of doing a `gs.info` to log the department of our Jackson's, we're now using a `setValue` function to change data stored in the `title` field on line 5. And then on line 6, we're calling a function to actually save our changes: `update()`. This, like the `query()` function in line 3, is often the first place to look if you're GlideRecord query isn't working. If you can't find any records, or your records aren't updating, chances are you missed one of these lines (or your queries are broken).
+
+At this point, you're probably reading this thinking... well why would I code this if I could just do it manually? Wouldn't it be quicker to update Jackson Cummings in the Sales department's Title manually?
+
+Well, the answer is yes. For that particular use case. But what if we removed the last name? What if we wanted to update the titles of all Jackson's in the Sales department? Or what if we wanted to update the titles of _all_ users of the Sales department? Or what if we wanted to update the titles of _all_ users, dependent on what department they are in? Hopefully now, you can see the use case for a GlideRecord query. It allows you to access a ton of data and take action on it, all with a few simple lines of code.
+
+
+## Another real-world use case and example
+
+In this example, we'll paint a real-world scenario: your client comes to you and says something along the lines of...
+* My Sales staff are all locked out of their email. They've opened tickets to get access restored, but the help desk hasn't responded. Many of them have been waiting 3 or more days for help. We need to flag these cases for the help desk so our Sales staff can check their emails.
+
+Ok, so... the first thing we'll do is take a look at these tickets. For some reason, they've been set to **low priority**. Since the help desk is busy, they have to knock out cases in priority order. So let's update all of these cases and set them to a **critical priority**, so they appear at the top of the help desk queue.
+
+So how can we do this in a GlideRecord? Let's write some code and find out:
+
+```
+[1] var inc = new GlideRecord('incident');
+[2] inc.addEncodedQuery('caller_id.department=221db0edc611228401760aec06c9d929^problem_id=051e8f6cc0a8016600cdf7fd19e10414');
+[3] inc.query();
+[4] while (inc.next()) {
+[5] inc.setValue('priority', '1');
+[6] inc.update();
+[7] }
+```
 
 # Using variables in your queries
 
