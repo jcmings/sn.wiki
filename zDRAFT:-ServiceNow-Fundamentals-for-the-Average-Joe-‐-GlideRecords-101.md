@@ -30,15 +30,31 @@ I want to quickly call out that I'm using `gr` as my variable name. You may see 
 Let's write a few more lines of code, and then break down what they all do:
 
 ```
-var user = new GlideRecord('sys_user');
-user.addQuery('name', 'Jackson');
-user.addEncodedQuery('last_name=Jackson');
-user.query();
+[1] var user = new GlideRecord('sys_user');
+[2] user.addQuery('first_name', 'Jackson');
+[3] user.addEncodedQuery('last_name=Cummings');
+[4] user.query();
+[5] while (user.next()) {
+[6] gs.info(user.name);
+[7] }
 ```
 
+1. So as mentioned, we initialized our variable `user` and specified that any time we user `user.` we are pointing towards that `sys_user` GlideRecord.
+2. Next, we've used `addQuery('first_name', 'Jackson')` to apply our first filter. This is going to add an "equal to" (or "is") filter; we only want users with the first_name of Jackson.
+3. We've added another query. This one is an **encoded query**. It's doing the same thing as our query in line #2, but just in a different way, and for last_name this time.
+4. This is a super important line of code that actually makes the query work. You need to tell the system to actually apply the filter. This line does that.
+5. We're now going to iterate through all of the **User `[sys_user]`** records that are returned after our filter was applied. If we were only looking for **one** record, we'd use `if (user.next()) {` instead of `while`. But in this example, I want to find all Jackson Cummings', and not just the first one that the system returns.
+6. We log to the system the `name` field of the **User `[sys_user]`** record. We know that the Full Name of the user is stored in the field with the value `name`, just as we know their First Name is stored in `first_name` and Last in `last_name`. So we're directly accessing that field to list all of the records on the **User `[sys_user]`** table that our query returned.
+7. Closing out our `while` loop here.
 
-## `addEncodedQuery` vs `addQuery`
+## A note on `addEncodedQuery` vs `addQuery` (lines 2 and 3 of the code)
 
+## A note on `while` vs `if` (line 5 of the code)
+
+
+## Before we move on
+
+There are a ton of different and more complex functions that are supported with GlideRecords. [Check out the ServiceNow docs](https://docs.servicenow.com/bundle/washingtondc-api-reference/page/app-store/dev_portal/API_reference/GlideRecord/concept/c_GlideRecordAPI.html) for a longer list.
 
 # Opening the door
 
