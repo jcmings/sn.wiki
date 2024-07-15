@@ -8,7 +8,6 @@ GlideRecords are a window into another record. GlideRecords are how we can use t
 
 GlideRecords are a _slightly_ more technical topic than the rest of this course, but I think they are important to understand. They are often used in **Business Rules**, which we just covered in the previous post of this series. At some point, you may need to "read" through a business rule's script -- by the end of this post, you should be comfortable enough with reading and understanding what GlideRecord code does. Eventually, you may even find yourself writing simple GlideRecord queries.
 
-
 # Opening the window
 
 In this section we'll talk about how GlideRecords can be used to find records. In the next section, **Opening the door**, we'll talk about how we can take actions on those records.
@@ -123,9 +122,9 @@ Well, the answer is yes. For that particular use case. But what if we removed th
 ## Another real-world use case and example
 
 In this example, we'll paint a real-world scenario: your client comes to you and says something along the lines of...
-* My Sales staff are all locked out of their email. They've opened tickets to get access restored, but the help desk hasn't responded. Many of them have been waiting 3 or more days for help. We need to flag these cases for the help desk so our Sales staff can check their emails.
+> My Sales staff are all locked out of their email. They've opened tickets to get access restored, but the help desk hasn't responded. Many of them have been waiting 3 or more days for help. We need to flag these cases for the help desk so our Sales staff can check their emails.
 
-Ok, so... the first thing we'll do is take a look at these tickets. For some reason, they've been set to **low priority**. Since the help desk is busy, they have to knock out cases in priority order. So let's update all of these cases and set them to a **critical priority**, so they appear at the top of the help desk queue.
+Ok, so... the first thing we'll do is take a look at these tickets. For some reason, they've been set to **Low priority**. Since the help desk is busy, they have to knock out cases in priority order. So let's update all of these cases set them to a **Critical priority**, so they appear at the top of the help desk queue. 
 
 So how can we do this in a GlideRecord? Let's write some code and find out:
 
@@ -135,13 +134,19 @@ So how can we do this in a GlideRecord? Let's write some code and find out:
 [3] inc.query();
 [4] while (inc.next()) {
 [5] inc.setValue('priority', '1');
-[6] inc.update();
-[7] }
+[6] inc.work_notes = 'Priority updated per request from The Boss'
+[7] inc.update();
+[8] }
 ```
+
+This should look pretty familiar to you by now. We've initialized our GlideRecord, added our query, and queried. Inside of our while loop, we're setting the priority field's value to 1 (critical) and also posting a work note to explain the priority change. Then, we update the cases.
+
+But what aren't we considering here? Well, for starters, we aren't considering cases that are already closed or cancelled... meaning that those cases will be impacted by this change too. Since we didn't add a filter to our query to _prevent_ closed/cancelled cases (or in-progress cases, for that matter) from being updated, they will get these priority + work note updates as well. I bring this up because I want to highlight the importance of validating that your GlideRecord query actually meets your business need.
+
 
 # Using variables in your queries
 
-You can use variables to make your code super dynamic. This is useful when you're using a business rule and want to plug in a relevant input. 
+You can use variables to make your code super dynamic. This is useful when you're using a business rule and want to plug in a relevant input. Or maybe you want to swap in-and-out a condition.
 
 ***
 
