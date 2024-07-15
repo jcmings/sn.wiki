@@ -136,7 +136,7 @@ So how can we do this in a GlideRecord? Let's write some code and find out:
 [3] inc.query();
 [4] while (inc.next()) {
 [5] inc.setValue('priority', '1');
-[6] inc.work_notes = 'Priority updated per request from The Boss'
+[6] inc.work_notes = 'Priority updated per request from The Boss';
 [7] inc.update();
 [8] }
 ```
@@ -149,6 +149,36 @@ But what aren't we considering here? Well, for starters, we aren't considering c
 # Using variables in your queries
 
 You can use variables to make your code super dynamic. This is useful when you're using a business rule and want to plug in a relevant input. Or maybe you want to swap in-and-out a condition.
+
+# How I like to approach writing my GlideRecord queries
+
+I like to use pseudo-code (basically just outline what I want my code to do in comments) before I write my code. So for the example above, I may start with this:
+
+```
+// look up all incidents associated with Problem ABC with a caller in Sales dept
+// for each of those records, update the priority to 1
+// and post a work note for auditability
+// and then update those incidents
+```
+
+And it eventually becomes this:
+
+```
+// look up all incidents associated with Problem ABC with a caller in Sales dept
+var inc = new GlideRecord('incident');
+inc.addEncodedQuery('caller_id.department=221db0edc611228401760aec06c9d929^problem_id=051e8f6cc0a8016600cdf7fd19e10414');
+inc.query();
+// for each of those records, update the priority to 1
+while (inc.next()) {
+inc.setValue('priority', '1');
+// and post a work note for auditability
+inc.work_notes = 'Priority updated per request from The Boss';
+// and then update those incidents
+inc.update();
+}
+```
+
+This way, not only are you helping yourself "check off" all the things that need to be done, but a future developer can easily trace your steps.
 
 ***
 
