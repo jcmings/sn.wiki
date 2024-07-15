@@ -124,9 +124,9 @@ Well, the answer is yes. For that particular use case. But what if we removed th
 ## Another real-world use case and example
 
 In this example, we'll paint a real-world scenario: your client comes to you and says something along the lines of...
-> My Sales staff are all locked out of their email. They've opened tickets to get access restored, but the help desk hasn't responded. Many of them have been waiting 3 or more days for help. We need to flag these cases for the help desk so our Sales staff can check their emails.
+> My Sales staff are all locked out of their email. Everyone has opened tickets to get access restored, but the help desk hasn't responded. Many of them have been waiting 3 or more days for help. We need to flag these cases for the help desk so our Sales staff can check their emails.
 
-Ok, so... the first thing we'll do is take a look at these tickets. For some reason, they've been set to **Low priority**. Since the help desk is busy, they have to knock out cases in priority order. So let's update all of these cases set them to a **Critical priority**, so they appear at the top of the help desk queue. 
+Ok, so... the first thing we'll do is take a look at the tickets. For some reason, they've been set to **Low priority**. Since the help desk is busy, they have to knock out cases in priority order. So let's update all of these cases set them to a **Critical priority**, so they appear at the top of the help desk queue. 
 
 So how can we do this in a GlideRecord? Let's write some code and find out:
 
