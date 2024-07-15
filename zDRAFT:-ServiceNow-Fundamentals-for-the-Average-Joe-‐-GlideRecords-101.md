@@ -50,7 +50,7 @@ Let's write a few more lines of code, and then break down what they all do. For 
 ## A note on `addEncodedQuery` vs `addQuery` (lines 2 and 3 of the code)
 
 Both `addEncodedQuery` and `addQuery` achieve the same thing: they add a "filter" onto our search. My preference is to use `addEncodedQuery` for a few reasons:
-* There are multiple operators that you _could_ add to `addQuery`, but I don't remember them all of the top of my head
+* It's more visually intuitive to me... I can see the types of comparison's I'm doing (like `=`, `>`, etc) in front of me. While I _could_ add these to the `addQuery`, I don't remember all the operators off the top of my head
 * Encoded queries can store multiple filters at once; alternatively, you would have to do multiple `addQuery`s for each filter you wanted to append
 * You can build the query right on your table view, and then right-click the breadcrumbs to copy it:
 
@@ -66,6 +66,8 @@ So if we wanted to make our code above more efficient, using an encoded query, w
 [5] gs.info(user.department);
 [6] }
 ```
+
+Now, line 2 says first_name is Jackson AND (`^`) last_name is Cummings. All in one line.
 
 ## A note on `while` vs `if` (line 5 of the code)
 
@@ -86,6 +88,9 @@ There are a ton of different and more complex functions that are supported with 
 ## Real-world use case and example 
 
 
+# Using variables in your queries
+
+You can use variables to make your code super dynamic. This is useful when you're using a business rule and want to plug in a relevant input. 
 
 ***
 
