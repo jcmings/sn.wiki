@@ -25,7 +25,16 @@ var gr = new GlideRecord('table_id_here');
 
 This line tells ServiceNow that we want to open a window into the table `table_id_here`. We are using `var gr` to allow us to use `gr` to access this window in subsequent lines of code. This will all make more sense as you read more.
 
-**Note:** The variable you use to access your GlideRecord (in the example above, `gr`) should be **descriptive**. When you are _only_ doing one action (for example, in a Business Rule, maybe you're only "opening a window" into one table), it's okay to use `gr`. But best practice would be to use a descriptive name, so future readers of your code can understand. For example, if you are opening a GlideRecord on the **User `[sys_user]`** table, you'll probably want to call your variable `user`: `var user = new GlideRecord('sys_user');`. This way, **you yourself** and other readers of your code don't get lost trying to follow the GlideRecord road.
+I want to quickly call out that I'm using `gr` as my variable name. You may see docs online that do the same. I typically only use `gr` when I'm doing a super simple GlideRecord query, since `gr` isn't a descriptive variable name. If my query were more complex, or if I were querying into multiple tables, I would use a more descriptive variable name, (e.g. `user` in `var user = new GlideRecord('sys_user')`. **It is best practice to use descriptive names**. For the remainder of the post and explanation, I'll follow best practice and actually use those descriptive names.
+
+Let's write a few more lines of code, and then break down what they all do:
+
+```
+var user = new GlideRecord('sys_user');
+user.addQuery('name', 'Jackson');
+user.addEncodedQuery('last_name=Jackson');
+user.query();
+```
 
 
 ## `addEncodedQuery` vs `addQuery`
