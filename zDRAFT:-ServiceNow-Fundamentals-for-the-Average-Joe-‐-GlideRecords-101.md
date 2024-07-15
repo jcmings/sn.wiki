@@ -72,7 +72,7 @@ Now, line 2 says first_name is Jackson AND (`^`) last_name is Cummings. All in o
 
 Sometimes, you only need to return one record in your GlideRecord. If this is the case, you can use `if`. But sometimes, you want to loop through _all_ of the records that are returned and take action on them. In this case, you would use `while`. 
 
-An example of only returning one record would be if you know _exactly_ what record you're trying to look up. For example, if I knew  I wanted to find the Jackson Cummings in the Sales department, I could add a query (either encoded or normal) with Jackson's **User `[sys_user]` sys_id and just use an `if` statement. Or -- I could add another query to add in the Sales department (and still use the `if` statement).
+An example of only returning one record would be if you know _exactly_ what record you're trying to look up. For example, if I knew  I wanted to find the Jackson Cummings in the Sales department, I could add a query (either encoded or normal) with Jackson's **User `[sys_user]`** sys_id and just use an `if` statement. Or -- I could add another query to add in the Sales department (and still use the `if` statement).
 
 But in the example above, I don't know how many Jackson Cummings' there are, and I don't know which departments they occupy. So I'm just listing out all of their departments before I move on. 
 
