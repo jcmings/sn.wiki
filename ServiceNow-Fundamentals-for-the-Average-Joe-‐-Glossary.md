@@ -52,7 +52,7 @@ I don't know how to describe this word without using it, so I'll give an example
 
 
 ### `Column` / `Field`
-Refers to a specific data point on your record. From the table view, because of how tables are columns and rows, this is called a **column**. From the form view, this may be called a **field**. **First name** is a column on the **User `[sys_user]`** table. As is **Email**. When you're looking at the form view, you may see this called the "Email field," for example.
+Refers to _the label for_ a specific data point on your record. (The specific data point itself would be the `value` of that field.) From the table view, because of how tables are columns and rows, this is called a **column**. From the form view, this may be called a **field**. **First name** is a column on the **User `[sys_user]`** table. As is **Email**. When you're looking at the form view, you may see this called the "Email field," for example.
 
 ***
 
