@@ -52,7 +52,8 @@ I don't know how to describe this word without using it, so I'll give an example
 
 
 ### `Column` / `Field`
-Refers to _the label for_ a specific data point on your record. (The specific data point itself would be the `value` of that field.) From the table view, because of how tables are columns and rows, this is called a **column**. From the form view, this may be called a **field**. **First name** is a column on the **User `[sys_user]`** table. As is **Email**. When you're looking at the form view, you may see this called the "Email field," for example.
+So every table can have multiple rows - AKA, multiple records. Each record has its own set of fields (sorry to use the word to define the word--but bear with me). For example, on the **User `[sys_user]`** table, there is a _field_ called **First name**. If we're looking at Jackson Cummings' **User `[sys_user]`** record, the _field_ **First name** would have a _value_ of **Jackson**. When we're looking at this data from a table view, we call fields **_columns_**. So if we were looking at the **User `[sys_user]`** table from the table view, we'd refer to **First name** as a **column**.
+
 
 ***
 
