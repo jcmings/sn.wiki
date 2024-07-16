@@ -21,7 +21,7 @@ A term to indicate that a component comes pre-built in ServiceNow, by ServiceNow
 The storage location for data. For example, there is a **User `[sys_user]`** table, which stores usernames, first names, last names, emails, passwords, etc. 
 ### `Record`
 A singular row in the table. In the **User `[sys_user]`** table, this would be a person. Like Jackson Cummings. Or Abraham Lincoln. Each person has their own user record.
-### What the heck does `[sys_user]` mean
+### Wait... what the hell does `[sys_user]` mean
 The fact that I'm using the `code` tags for all of these vocab terms is definitely not going to help me when I'm explaining this "term." If you see a bold word followed by a bracketed word in this post, it simply means I am providing the **display name** and the  **technical name** of the table. So `[sys_user]` is the technical name for the table **User**. Hence, **User `[sys_user]`**. Another example would be **Incident `[incident]`** (the Incident **table**, which holds Incident **records**).
 
 ### `Filter navigator`
