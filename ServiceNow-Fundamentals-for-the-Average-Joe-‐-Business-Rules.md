@@ -40,17 +40,23 @@ Above our **Filter condition** is the **When** selection. Right now, we have **b
 
 The **Actions** tab is a user-friendly way of telling the business rule what should happen when it executes.
 
-![image](https://github.com/user-attachments/assets/44f8983e-545b-4bc8-a46f-ecb7e22a6197)
+So, fun fact. **Priority** is actually controlled by what ServiceNow calls [priority lookup rules](https://docs.servicenow.com/bundle/vancouver-it-service-management/page/product/incident-management/task/def-prio-lookup-rules.html) (at least on the **Incident `[incident]`** table). So to automatically update our priority, we actually need to set two _other_ fields in our actions. I only know this because I had to rewrite this article to make it work (👎). Anyway, check it out:
 
-In the screenshot above, we are using the **Actions** tab to set the Priority to Critical. And now that we have our **When to run** set up and our **Actions** set up, we're done. We can save our business rule and it will work.
+![image](https://github.com/user-attachments/assets/f5c96acf-690c-4ca9-a9bd-b33cc74c96c4)
+
+
+In the screenshot above, we are using the **Actions** tab to set the **Urgency** and **Impact** to _High_. In turn, these will update the **Priority** of the case to _Critical_. 
+
+And now that we have our **When to run** set up and our **Actions** set up, we're done. We can save our business rule and it will work.
+
 
 ## "Advanced" tab
 
 The **Advanced** tab is where you can script your conditions and actions. Often times, you'll see that developers completely neglect the **Actions** tab in favor of scripting the actions. This may occur because a developer needs to run additional checks in the script that check other tables.
 
-![image](https://github.com/user-attachments/assets/58c7a549-572f-49f9-8ef3-3167f9f24e18)
+![image](https://github.com/user-attachments/assets/fbb47bda-7045-4f32-a93b-e268485fb443)
 
-In the screenshot above, we're using `current` to access the trigger case. The Priority field is called `priority`, so we can use `current.priority` to access that field.
+In the screenshot above, we're using `current` to access the trigger case. The Urgency field is called `urgency`, and Impact is `impact`, so we can use `current.urgency` and `current.impact` to access those fields.
 
 
 ***
