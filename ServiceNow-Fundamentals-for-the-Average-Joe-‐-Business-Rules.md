@@ -36,7 +36,7 @@ Next, I'll call your attention towards the bottom of the screenshot, where we se
 
 Above our **Filter condition** is the **When** selection. Right now, we have **before** selected. Most business rules you create will be **before** rules. This configuration tells the system: right before a case with a VIP Caller is inserted or updated, execute this business rule. 
 
-Some business rules have an **after** configuration -- we won't go into a ton of detail on this, but you may want to use an **after** rule if your action is dependent on another record changing. There's also **query** business rules, which can restrict a user's ability to see records.
+Some business rules have an **after** configuration -- we won't go into a ton of detail on this, but you may want to use an **after** rule if your action is dependent on another record changing. There's also **query** business rules, which can restrict a user's ability to see records. And of course, there's **delete** business rules, which trigger when a record gets deleted. A use case for this -- before deleting a **User `[sys_user]`** record, removing that sys_id from all of its groups. 
 
 ## "Actions" tab
 
