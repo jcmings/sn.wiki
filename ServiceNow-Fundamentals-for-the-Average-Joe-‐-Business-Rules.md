@@ -28,7 +28,7 @@ We're going to give this a descriptive title so we know what it does. And we'll 
 
 ![image](https://github.com/user-attachments/assets/133a9275-4908-4876-8653-b2e85ee14428)
 
-First, let me call your attention to the right-side of the screenshot, where we have **Insert** and **Update** checked. By checking both of these boxes, we're telling the system that any time an **Incident `[incident]`** record gets inserted into the database OR updated, we should trigger this business rule.
+First, let me call your attention to the right-side of the screenshot, where we have **Insert** and **Update** checked. By checking both of these boxes, we're telling the system that any time an **Incident `[incident]`** record gets inserted into the database OR updated, we should trigger this business rule. (There's also **query** business rules, which can restrict a user's ability to see records. And of course, there's **delete** business rules, which trigger when a record gets deleted.) 
 
 Next, I'll call your attention towards the bottom of the screenshot, where we set up a **Filter condition**. We're adding another layer of restriction to our business rule, so now, we're _only_ going to execute this business rule when an **Incident `[incident]`** case that has a VIP Caller is inserted or updated. So if we have a case created by an average joe, we won't have to worry about the priority getting set.
 
@@ -36,7 +36,7 @@ Next, I'll call your attention towards the bottom of the screenshot, where we se
 
 Above our **Filter condition** is the **When** selection. Right now, we have **before** selected. Most business rules you create will be **before** rules. This configuration tells the system: right before a case with a VIP Caller is inserted or updated, execute this business rule. 
 
-Some business rules have an **after** configuration -- we won't go into a ton of detail on this, but you may want to use an **after** rule if your action is dependent on another record changing. There's also **query** business rules, which can restrict a user's ability to see records. And of course, there's **delete** business rules, which trigger when a record gets deleted. A use case for this -- before deleting a **User `[sys_user]`** record, removing that sys_id from all of its groups. 
+Some business rules have an **after** configuration -- we won't go into a ton of detail on this, but you may want to use an **after** rule if your action is dependent on another record changing. There's also **display** and **async** business rules, but we definitely won't be going into detail on those in this course. I barely know what those are myself, and I'm the one writing this article!
 
 ## "Actions" tab
 
