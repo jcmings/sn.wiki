@@ -59,11 +59,11 @@ Some records allow you to view the **History** of a record in a Calendar or List
 
 Instead of clicking your browser's refresh button, you can use this option to refresh your form.
 
-## Asynchronous changes to a form you're viewing
+## Synchronous changes to a form you're viewing
 
 ![image](https://github.com/jcmings/sn/assets/173635519/fb2b90fe-face-4155-a325-024e595c3b92)
 
-If you see a little heart-beat icon appear next to a field, it means that someone else has changed the value of that field while you're viewing the record. In other words, the change has happened asynchronously (at the same time). 
+If you see a little heart-beat icon appear next to a field, it means that someone else has changed the value of that field while you're viewing the record.
 
 **Note:** If you're working on something that someone else is actively working on, it's recommended to reload the record before committing (saving) any of your changes. This is more relevant for developers working on different bits of code on the same record. If you're a developer, make sure to communicate with your team to avoid overwriting each other's work.
 
