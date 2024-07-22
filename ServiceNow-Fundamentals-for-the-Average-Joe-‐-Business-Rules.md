@@ -34,7 +34,9 @@ Next, I'll call your attention towards the bottom of the screenshot, where we se
 
 **Side note:** The VIP field is a field on the **User `[sys_user]`** table. To get this to display, when I chose the dropdown where VIP is selected in the screenshot, I scrolled to the bottom and selected **Show related fields**. This allowed me to dot-walk into the **Caller** field and see the **VIP** field. So technically, our filter condition is `Caller.VIP=true`.
 
-Above our **Filter condition** is the **When** selection. Right now, we have **before** selected. Most business rules you create will be **before** rules. This configuration tells the system: right before a case with a VIP Caller is inserted or updated, execute this business rule. (Some business rules have an **after** configuration -- we won't go into a ton of detail on this, but you may want to use an **after** rule if your action is dependent on another record changing.)
+Above our **Filter condition** is the **When** selection. Right now, we have **before** selected. Most business rules you create will be **before** rules. This configuration tells the system: right before a case with a VIP Caller is inserted or updated, execute this business rule. 
+
+Some business rules have an **after** configuration -- we won't go into a ton of detail on this, but you may want to use an **after** rule if your action is dependent on another record changing. There's also **query** business rules, which can restrict a user's ability to see records.
 
 ## "Actions" tab
 
@@ -58,6 +60,22 @@ The **Advanced** tab is where you can script your conditions and actions. Often 
 
 In the screenshot above, we're using `current` to access the trigger case. The Urgency field is called `urgency`, and Impact is `impact`, so we can use `current.urgency` and `current.impact` to access those fields.
 
+You may be a slightly more advanced user and notice that I'm not using `current.update()`. That's because I know the _current_ record is going to be updated momentarily -- we are in a before business rule, after all -- so I want to avoid possible recursion. For more info on using `current.update()`, check out [KB0715782](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0715782).
+
+# What are some other use cases?
+
+There's innumerable use cases for business rules in ServiceNow. There's actually a bunch that come OOTB that you probably haven't thought about:
+
+* Adding users to groups, and updating the **Group Member `[sys_user_grmember]`** table
+* Adding roles to users
+* Copying info to child cases
+* Updating case closure or cancellation data
+
+But there's also use cases that may be more custom to your business. Like I said, there are innumerable use cases. Here's a few that I've seen done:
+
+* Setting an indicator flag checkbox to true when the non-assigned to user updates the case (this is in conjunction with a [field decoration](https://docs.servicenow.com/bundle/washingtondc-platform-administration/page/administer/field-administration/concept/c_Decorations.html))
+* Updating the _balance_ field on a case record when financial data is entered into another table
+* Automatically setting the value of a field on a new case (instead of using Default value)
 
 ***
 
