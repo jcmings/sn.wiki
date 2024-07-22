@@ -22,15 +22,36 @@ So let's dive into setting up our business rule:
 
 ![image](https://github.com/user-attachments/assets/ed5a51af-17fc-43a1-8bfe-26f7b94fa8a8)
 
-We're going to give this a descriptive title so we know what it does. And we'll choose **Incident `[incident]`** as our table, since we want to set the priority of these cases. (Please note that I am using _incident_ and _case_ interchangeably.) We've also checked the **Advanced** box, so we can see some extra options below.
+We're going to give this a descriptive title so we know what it does. And we'll choose **Incident `[incident]`** as our table, since we want to set the priority of these cases. (Please note that I am using _incident_ and _case_ interchangeably.) We've also checked the **Advanced** box, so we can see some extra options below. Let's jump into the **When to run** tab.
+
+## "When to run" tab
 
 ![image](https://github.com/user-attachments/assets/133a9275-4908-4876-8653-b2e85ee14428)
 
-First, let me call your attention to the right-side of the screen, where we have **Insert** and **Update** checked. By checking both of these boxes, we're telling the system that any time an **Incident `[incident]`** record gets inserted into the database OR updated, we should trigger this business rule.
+First, let me call your attention to the right-side of the screenshot, where we have **Insert** and **Update** checked. By checking both of these boxes, we're telling the system that any time an **Incident `[incident]`** record gets inserted into the database OR updated, we should trigger this business rule.
 
-At the bottom of the **When to run** section is the **Filter condition**. 
+Next, I'll call your attention towards the bottom of the screenshot, where we set up a **Filter condition**. We're adding another layer of restriction to our business rule, so now, we're _only_ going to execute this business rule when an **Incident `[incident]`** case that has a VIP Caller is inserted or updated. So if we have a case created by an average joe, we won't have to worry about the priority getting set.
 
-We're essentially adding another condition to the **Insert** and **Update** condition mentioned above in this section. 
+**Side note:** The VIP field is a field on the **User `[sys_user]`** table. To get this to display, when I chose the dropdown where VIP is selected in the screenshot, I scrolled to the bottom and selected **Show related fields**. This allowed me to dot-walk into the **Caller** field and see the **VIP** field. So technically, our filter condition is `Caller.VIP=true`.
+
+Above our **Filter condition** is the **When** selection. Right now, we have **before** selected. Most business rules you create will be **before** rules. This configuration tells the system: right before a case with a VIP Caller is inserted or updated, execute this business rule. (Some business rules have an **after** configuration -- we won't go into a ton of detail on this, but you may want to use an **after** rule if your action is dependent on another record changing.)
+
+## "Actions" tab
+
+The **Actions** tab is a user-friendly way of telling the business rule what should happen when it executes.
+
+![image](https://github.com/user-attachments/assets/44f8983e-545b-4bc8-a46f-ecb7e22a6197)
+
+In the screenshot above, we are using the **Actions** tab to set the Priority to Critical. And now that we have our **When to run** set up and our **Actions** set up, we're done. We can save our business rule and it will work.
+
+## "Advanced" tab
+
+The **Advanced** tab is where you can script your conditions and actions. Often times, you'll see that developers completely neglect the **Actions** tab in favor of scripting the actions. This may occur because a developer needs to run additional checks in the script that check other tables.
+
+![image](https://github.com/user-attachments/assets/58c7a549-572f-49f9-8ef3-3167f9f24e18)
+
+In the screenshot above, we're using `current` to access the trigger case. The Priority field is called `priority`, so we can use `current.priority` to access that field.
+
 
 ***
 
