@@ -4,7 +4,7 @@
 
 # What are GlideRecords?
 
-GlideRecords are a window into another record. GlideRecords are how we can use the same filters we'd apply to a table view, but in code form. We can use GlideRecords to do more than just peek through the window to a record -- we can use them to open the door.
+GlideRecords are a window into another record. GlideRecords are how we can use the same filters we'd apply to a list view, but in code form. We can use GlideRecords to do more than just peek through the window to a record -- we can use them to open the door.
 
 GlideRecords are a _slightly_ more technical topic than the rest of this course, but I think they are important to understand. They are often used in **Business Rules**, which we just covered in the previous post of this series. At some point, you may need to "read" through a business rule's script -- by the end of this post, you should be comfortable enough with reading and understanding what GlideRecord code does. Eventually, you may even find yourself writing simple GlideRecord queries.
 
