@@ -34,3 +34,8 @@ In this series, I'll introduce you to ServiceNow and provide an easy-to-understa
 * The importance of keeping good documentation
 * Mass-posting comments from a dashboard
 
+**Upcoming beginner series posts**
+* Update sets (+ application scopes)
+* UI Policies
+* Record producers and catalog items
+* Guided Tours
