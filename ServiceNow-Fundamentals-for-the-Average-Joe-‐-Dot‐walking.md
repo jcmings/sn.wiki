@@ -63,4 +63,4 @@ I want to call out that these changes are global. So if you change the form layo
 
 ***
 
-> Next post in series: TBD
+> Next post in series: [Business Rules](https://github.com/jcmings/sn/wiki/ServiceNow-Fundamentals-for-the-Average-Joe-%E2%80%90-Business-Rules)
