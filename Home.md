@@ -36,6 +36,7 @@ In this series, I'll introduce you to ServiceNow and provide an easy-to-understa
 
 **Upcoming beginner series posts**
 * Update sets (+ application scopes)
+* Groups and roles
 * UI Policies
 * Record producers and catalog items
 * Guided Tours
