@@ -14,6 +14,8 @@ In this series, I'll introduce you to ServiceNow and provide an easy-to-understa
 5. [ServiceNow Fundamentals for the Average Joe - Favorites](https://github.com/jcmings/sn/wiki/ServiceNow-Fundamentals-for-the-Average-Joe-%E2%80%90-Favorites)
 6. [ServiceNow Fundamentals for the Average Joe - Smart Navigation](https://github.com/jcmings/sn/wiki/ServiceNow-Fundamentals-for-the-Average-Joe-%E2%80%90-Smart-Navigation)
 7. [ServiceNow Fundamentals for the Average Joe - Dot-walking](https://github.com/jcmings/sn/wiki/ServiceNow-Fundamentals-for-the-Average-Joe-%E2%80%90-Dot%E2%80%90walking)
+8. [ServiceNow Fundamentals for the Average Joe - Business Rules](https://github.com/jcmings/sn/wiki/ServiceNow-Fundamentals-for-the-Average-Joe-%E2%80%90-Business-Rules)
+9. [ServiceNow Fundamentals for the Average Joe - GlideRecords 101](https://github.com/jcmings/sn/wiki/ServiceNow-Fundamentals-for-the-Average-Joe-%E2%80%90-GlideRecords-101)
 
 ### **More advanced? Check these out:**
 * [My favorite SNUtils slashcommands](https://github.com/jcmings/sn/wiki/My-favorite-SNUtils-slashcommands)
