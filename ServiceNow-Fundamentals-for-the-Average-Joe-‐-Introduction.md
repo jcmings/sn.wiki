@@ -14,6 +14,8 @@ This is the first of many posts. This post will introduce you to ServiceNow and 
 5. [Favorites](https://github.com/jcmings/sn/wiki/ServiceNow-Fundamentals-for-the-Average-Joe-%E2%80%90-Favorites)
 6. [Smart Navigation](https://github.com/jcmings/sn/wiki/ServiceNow-Fundamentals-for-the-Average-Joe-%E2%80%90-Smart-Navigation)
 7. [Dot-walking](https://github.com/jcmings/sn/wiki/ServiceNow-Fundamentals-for-the-Average-Joe-%E2%80%90-Dot%E2%80%90walking)
+8. [Business Rules](https://github.com/jcmings/sn/wiki/ServiceNow-Fundamentals-for-the-Average-Joe-%E2%80%90-Business-Rules)
+9. [GlideRecords 101](https://github.com/jcmings/sn/wiki/ServiceNow-Fundamentals-for-the-Average-Joe-%E2%80%90-GlideRecords-101)
 
 # What is ServiceNow
 Simply put, ServiceNow is a database that you can interact with from the "front-end" and the "back-end". It's a collection of records, and the rules behind those records, and the rules behind who can access and interact with those records. It may make more sense if you've ever "submitted a ticket" for something:
