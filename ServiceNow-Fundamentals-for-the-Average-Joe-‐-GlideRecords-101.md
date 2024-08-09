@@ -182,4 +182,4 @@ This way, not only are you helping yourself "check off" all the things that need
 
 ***
 
-> Next post in series: TBD
+> Next post in series: TBD! In the meantime, check out one of my more (advanced posts)[https://github.com/jcmings/sn/wiki/My-favorite-SNUtils-slashcommands].
