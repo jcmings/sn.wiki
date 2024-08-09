@@ -79,4 +79,4 @@ But there's also use cases that may be more custom to your business. Like I said
 
 ***
 
-> Next post in series: GlideRecords 101
+> Next post in series: [GlideRecords 101](https://github.com/jcmings/sn/wiki/ServiceNow-Fundamentals-for-the-Average-Joe-%E2%80%90-GlideRecords-101)
