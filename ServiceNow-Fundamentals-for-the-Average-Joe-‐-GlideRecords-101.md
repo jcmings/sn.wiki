@@ -42,7 +42,7 @@ Let's write a few more lines of code, and then break down what they all do. For 
 2. Next, we've used `addQuery('first_name', 'Jackson')` to apply our first filter. This is going to add an "equal to" (or "is") filter; we only want users with the first_name of Jackson.
 3. We've added another query. This one is an **encoded query**. It's doing the same thing as our query in line #2, but just in a different way, and for last_name this time.
 4. This is a super important line of code that actually makes the query work. You need to tell the system to actually apply the filter. This line does that.
-5. We're now going to iterate through all of the **User `[sys_user]`** records that are returned after our filter was applied. If we were only looking for **one** record, we'd use `if (user.next()) {` instead of `while`. But in this example, I want to find all Jackson Cummings', and not just the first one that the system returns.
+5. We're now going to iterate through all of the **User `[sys_user]`** records that are returned after our filter was applied. If we were only looking for **one** record, we'd use `if (user.next()) {` instead of `while`. But in this example, I want to find _all_ Jackson Cummings', and not just the first one that the system returns.
 6. We log to the system the `department` field of the **User `[sys_user]`** record. We know that the Department of the user is stored in the field with the value `department`, just as we know their First Name is stored in `first_name` and Last in `last_name`. So we're directly accessing that field to list all of the departments associated with any Jackson Cummings.
 7. Closing out our `while` loop here.
 
@@ -118,7 +118,7 @@ Instead of doing a `gs.info` to log the department of our Jackson's, we're now u
 
 At this point, you're probably reading this thinking... well why would I code this if I could just do it manually? Wouldn't it be quicker to update Jackson Cummings in the Sales department's Title manually?
 
-Well, the answer is yes. For that particular use case. But what if we removed the last name? What if we wanted to update the titles of all Jackson's in the Sales department? Or what if we wanted to update the titles of _all_ users of the Sales department? Or what if we wanted to update the titles of _all_ users, dependent on what department they are in? Hopefully now, you can see the use case for a GlideRecord query. It allows you to access a ton of data and take action on it, all with a few simple lines of code.
+Well, the answer is yes. For that particular use case. But what if we removed the last name? What if we wanted to update the titles of all Jackson's in the Sales department? Or what if we wanted to update the titles of all _users_ of the Sales department? Or what if we wanted to update the titles of all _users_, dependent on what department they are in? Hopefully now, you can see the use case for a GlideRecord query. It allows you to access a ton of data and take action on it, all with a few simple lines of code.
 
 
 ## Another real-world use case and example
