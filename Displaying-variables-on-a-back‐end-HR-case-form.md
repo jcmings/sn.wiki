@@ -25,7 +25,7 @@ So how can we get variables to display? It's actually pretty simple, and it's a 
 
 ### Creating a UI Macro
 
-I'm not going to lie. I don't really know much about UI Macros. But this worked when I borrowed inspiration from another UI Macro, so here we go. You're going to head over to **System UI > UI Macros** and create a new one. It should look like this:
+I'm not going to lie. I don't really know much about UI Macros. And I definitely don't know much about Jelly code. But this worked when I borrowed inspiration from another UI Macro, so here we go. You're going to head over to **System UI > UI Macros** and create a new one. It should look like this:
 
 ![image](https://github.com/user-attachments/assets/177dad06-9ea4-4ae4-a13a-29d939203450)
 
