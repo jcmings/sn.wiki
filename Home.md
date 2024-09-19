@@ -27,6 +27,7 @@ In this series, I'll introduce you to ServiceNow and provide an easy-to-understa
 * [User and HR Criteria for Service Catalog items](https://github.com/jcmings/sn/wiki/User-and-HR-Criteria-for-Service-Catalog-items)
 * [Clutch functionality: Force to Update Set](https://github.com/jcmings/sn/wiki/Clutch-functionality:-Force-to-Update-Set)
 * [Automatic update set and STRY linkage](https://github.com/jcmings/sn/wiki/Automatic-update-set-and-STRY-linkage)
+* [Displaying variables on a back‐end HR case form](https://github.com/jcmings/sn/wiki/Displaying-variables-on-a-back%E2%80%90end-HR-case-form)
 
 **Upcoming posts**
 * The power of GraphQL: optimizing performance
