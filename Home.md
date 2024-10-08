@@ -28,6 +28,7 @@ In this series, I'll introduce you to ServiceNow and provide an easy-to-understa
 * [Clutch functionality: Force to Update Set](https://github.com/jcmings/sn/wiki/Clutch-functionality:-Force-to-Update-Set)
 * [Automatic update set and STRY linkage](https://github.com/jcmings/sn/wiki/Automatic-update-set-and-STRY-linkage)
 * [Displaying variables on a back‐end HR case form](https://github.com/jcmings/sn/wiki/Displaying-variables-on-a-back%E2%80%90end-HR-case-form)
+* [A brief intro to GlideAjax](https://github.com/jcmings/sn/wiki/A-brief-intro-to-GlideAjax)
 
 **Upcoming posts**
 * The power of GraphQL: optimizing performance
