@@ -11,7 +11,7 @@ So how can you set this all up? To effectively use GlideAjax, you'll need...
 
 ## Demonstrating with an example
 
-For our example, we'll be selecting an Incident from a dropdown on a catalog item. When we choose the incident, we want the Incident Short Description field to be auto populate.
+For our example, we'll be selecting an Incident from a dropdown on a catalog item. When we choose the incident, we want the Incident Short Description field to auto populate.
 
 In the end, it'll look something like this:
 
