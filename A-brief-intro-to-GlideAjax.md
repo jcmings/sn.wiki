@@ -30,7 +30,7 @@ So I've set mine up as follows:
 
 I've named it **IncidentUtilsTwo**, I've made it **accessible from all scopes**, and I've ensured it is **client callable**. Once you punch in a name for the script include, the API Name and some of the script will automatically fill out. 
 
-One thing I will call out is that I've added the additional text on line 2: `Object.extendsObject(AbstractAjaxProcessor,`. Why? I don't entirely know, to be honest, but most of the post's I've read and scripts I've seen include it, and I struggle to get my GlideAjax to work without it.
+One thing I will call out is that I've added the additional text on line 2: `Object.extendsObject(AbstractAjaxProcessor,`. Why? I don't entirely know, to be honest, but most of the posts I've read and scripts I've seen include it, and I struggle to get my GlideAjax to work without it.
 
 Anyway, moving on. Line 4 of the script include is where you title your function. In this case, I'm calling my function **getShortDesc**. Inside the function call, I've got my standard server-script and end with a **return** statement. This way, we know when we call our function, we're getting something back.
 
