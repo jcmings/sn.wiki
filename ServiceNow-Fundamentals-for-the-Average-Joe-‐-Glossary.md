@@ -7,7 +7,7 @@
 Lotta new vocab words to learn. Here's a bit of a glossary. Terms are notated in the `code` styling because it looks cooler that way.
 
 ### `Front End` 
-The user-friendly web page that the requestor will interact with. 
+The user-friendly web page that the requestor will interact with. You may also hear this referred to as the “portal”. 
 
 _Note: You may see me use the spelling 'front-end' interchangeably..._
 ### `Back End`
