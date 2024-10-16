@@ -32,6 +32,8 @@ I've named it **IncidentUtilsTwo**, I've made it **accessible from all scopes**,
 
 One thing I will call out is that I've added the additional text on line 2: `Object.extendsObject(AbstractAjaxProcessor,`. Why? I don't entirely know, to be honest, but most of the posts I've read and scripts I've seen include it, and I struggle to get my GlideAjax to work without it.
 
+**IMPORTANT NOTE:** If you are in a scoped application (e.g. your Application is _not_ Global), you will need to add `global.` in front of AbstractAjaxProcessor so the line reads `Object.extendsObject(global.AbstractAjaxProcessor,`.
+
 Anyway, moving on. Line 4 of the script include is where you title your function. In this case, I'm calling my function **getShortDesc**. Inside the function call, I've got my standard server-script and end with a **return** statement. This way, we know when we call our function, we're getting something back.
 
 The last thing worth mentioning before we move on is line 5 -- this statement: `var loaded = this.getParameter('sysparm_inc_number')`. In particular, I want you to focus on the `getParameter` function, which expects to receive `sysparm_inc_number`. `sysparm_inc_number` is one of the values I'll pass along in my function call (which we'll get to in the next section). So we're passing through a parameter to our function, and the code is able to accept it by using the `this.getParameter()` function. I am simply locally naming this variable **loaded** to make it easier for me on line 7.
