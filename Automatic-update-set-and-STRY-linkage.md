@@ -24,6 +24,8 @@ I've set this up to run _**after**_ **insert** or **update**. You can also set i
 
 In the **Advanced** tab, pop in the following code. Thanks ChatGPT. Make sure to use the name of your field that you created on the **Story `[rm_story]`** field -- mine's called **u_related_update_sets**.
 
+**NOTE:** The script below does not check if your update set is already linked to the story; as a result, you may see duplicate update sets listed on your STRY records. I no longer have access to the updated script that performs this check. But it's pretty simple to add; basically, you just need to add a line that checks if the current sys_id is already present with the `if(storyGR.next()) {` statement.
+
 ```
 (function executeRule(current, previous /*null when async*/) {
 
