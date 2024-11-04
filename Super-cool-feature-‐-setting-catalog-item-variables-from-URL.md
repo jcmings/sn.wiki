@@ -7,4 +7,7 @@ And that works great. Full stop. But it got me thinking... what if I could send 
 And so the research began! After doing some Googling, I found exactly what I was looking for... Enter **The SN Guys**. They posted the solution I was looking for: [setting catalog item variables from URL parameters](https://snprotips.com/setting-catalog-item-variables-from-url). By retrieving their update set and adding a variable set onto a catalog item, you can now load catalog items with pre-defined values. This is beyond useful; for example, you could conditionally display different catalog items with different options pre-loaded to different users.
 
 
+**Everything you need to know about how to use the tool** is located in the post linked above. One thing I will note: if you are passing a URL through Virtual Agent, you may run into trouble if you include the `{` or `}` characters in the URL. If you run into that issue, I'd recommend encoding them. (The post outlines what this means, but if you're stuck, you can basically use something like [this w3schools HTML encoder](https://www.w3schools.com/tags/ref_urlencode.ASP) to convert characters like `{` into `%7B`.
+
+
 If you're reading this post, I would encourage you to check out what the SN Guys have built. It's a game changer. I know this Github wiki of mine isn't even indexed by search engines, so this probably isn't an effective advertisement for the tool... but we can consider this post a time capsule of appreciation. 
