@@ -38,7 +38,6 @@ Here's what you need to know:
 * **Description**: here, you can provide additional information about what the update set is intending to do.
 * **Application**: this gets auto-filled by the system, depending on which application scope you're currently in.
 
-When you **Submit and Make Current**, you are ensuring that the next record you update will be captured in _this_ update set (if applicable). 
 
 ## Switching between update sets
 
