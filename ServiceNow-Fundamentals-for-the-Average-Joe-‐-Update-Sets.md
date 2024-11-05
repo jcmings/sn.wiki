@@ -81,7 +81,7 @@ If this is your first time doing this, I recommend reaching out to your platform
 
 ### Completing your update set
 
-When you're done, and your changes have been tested, and you have the thumbs up to move "up the stack" (e.g. from DEV to TEST), navigate back to your update set. If you have _batched_ update sets together (meaning, you have assigned a Parent update set), and they are _all_ ready to go, open the Parent update set. The first-next step is to change the **State** field to **Complete**. Once you do this, you'll see a new **related link** pop up, allowing you to **Export to XML**:
+When you're done, and your changes have been tested, and you have the thumbs up to move "up the stack" (e.g. from DEV to TEST), navigate back to your update set. If you have _batched_ update sets together (meaning, you have assigned a Parent update set), and they are _all_ ready to go, open the Parent update set. The first-next step is to change the **State** field to **Complete**. Once you save the record, you'll see a new **related link** appear, allowing you to **Export to XML**:
 
 ![image](https://github.com/user-attachments/assets/eb4185dc-2cad-4b3f-87ed-3d255239fda2)
 
@@ -91,7 +91,7 @@ This will initiate a XML file download to your computer. Save this some place sa
 
 Now that you have exported your update set to XML, the next step is to retrieve it. To do so, head over to **System Update Sets > Retrieved Update Sets**. Scroll to the bottom of the page and choose the **related link** **Import Update Set from XML**.
 
-Upload your file and you'll be taken back to the **Retrieved Update Sets** page. Find your update set (hint: it'll have a State of **Loaded**). From that page, you will **Preview** how the changes are read by the newer ServiceNow instance. You may get a few errors at this stage; it is important to review each error to determine what action to take. Unfortunately, I cannot guide you on what steps to take, but note that it is common to **Accept remote updates** to ensure that your most-recent updates from DEV overwrite whatever is necessary in TEST.
+Upload your file and you'll be taken back to the **Retrieved Update Sets** page. Find your update set (hint: it'll have a **State** of **Loaded**). From that page, you will **Preview** how the changes are read by the newer ServiceNow instance. You may get a few errors at this stage; it is important to review each error to determine what action to take. Unfortunately, I cannot guide you on what steps to take, but note that it is common to **Accept remote updates** to ensure that your most-recent updates from DEV overwrite whatever is necessary in TEST.
 
 # Parting notes
 
