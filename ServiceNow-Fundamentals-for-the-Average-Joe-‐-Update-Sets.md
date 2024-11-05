@@ -2,9 +2,6 @@
 
 ***
 
-
-# To be continued... in the event that you are reading this post as I am actively working on it. :)
-
 # A preface: Application Scopes
 
 **Application scopes** are essential to understand before learning about update sets. **Application scopes** are basically containers that keep everything related to a specific application together, but also separate from other applications. This allows applications to be secure and ensures that changes to one product do not impact every other product.
