@@ -3,6 +3,8 @@ In light of a series ([1](https://www.servicenow.com/community/developer-forum/h
 
 Note -- I am literally copy and pasting from a Community user named Nick Parsons. Thank you Nick for describing how to do this. 
 
+I have tested the second one; you simply just pop this into a catalog client script.
+
 ### Get an array of attachments
 
 You can get an array of attachments in a catalog client script by inspecting the angular scope like so:
