@@ -13,7 +13,7 @@ Before we begin, it’s important to understand the difference between `$broadca
 
 As depicted in the image on the left, if you’re sending data **from parent to child**, you use the `$broadcast` method. 
 
-If you’re sending data **from child to parent**, you use the `$emit` method. An easy way to remember this is _**$emit sends up**_.
+If you’re sending data **from child to parent**, you use the `$emit` method. An easy way to remember this is _**$emit sends up**_. (Editing this post months later to say that I totally forgot this "catchphrase" and had to come back to look it up.)
 
 Since one widget is contained within another, you use `$scope`.
 
