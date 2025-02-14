@@ -1,6 +1,11 @@
 > Previous post in the series: [Update Sets](https://github.com/jcmings/sn/wiki/ServiceNow-Fundamentals-for-the-Average-Joe-%E2%80%90-Update-Sets)
 
 ***
+# This page is under construction :)
+
+
+
+
 
 # Groups and Roles
 
@@ -13,7 +18,7 @@ Groups and roles are how we manage access to things in ServiceNow. You should al
 
 A role is what gives you C,R,U,D (create, read, update, delete) access to a table. So a role is technically an access control. We won't dive too deep on the subject of access controls in this post, but just know that roles are what allow you to make edits, insert records, and delete records. 
 
-So, in a purely fictional example, a **Table [table]** could have a `reader` role, a `writer` role, a `deleter` role, and a `creator` role. If a user has the `reader` role (which, as we know by now, should be granted via group membership!) and no other roles, they are able to view records, but not update them, delete them, or create them. The same is true for all of the other verbs/roles. 
+So, in a purely fictional example, a **Table [table]** could have a `reader` role, a `writer` role, a `deleter` role, and a `creator` role. If a user has the `reader` role (which, as we know by now, should be granted via group membership!) and no other roles, they are able to view records, but not update them, delete them, or create them. You can swap out the other verbs for the most part.
 
 ***************no^
 
