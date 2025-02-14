@@ -35,9 +35,11 @@ In the screenshots above, we can also see related list tabs for **Roles** and **
 
 Importantly, the **child groups also inherit the roles from the parent groups**. 
 
-So if the **Sales** group has a role, the **Hardware Sales** and **Software Sales** groups will also get that role. In the screenshot below, we're looking at the **Roles** related list on the **Software Sales** group, and we can tell that role is inherited based on the **true** value in the **Inherits** field. (Note: this is a random role I added for the sake of this example; also this was added _after_ taking the earlier screenshots (which explains why you're not seeing Roles (1) in the earlier screenshot of Roles related lists).)
+So if the **Sales** group has a role, the **Hardware Sales** and **Software Sales** groups will also get that role. In the screenshot below, we're looking at the **Roles** related list on the **Software Sales** group record, and we can tell that role is inherited based on the **true** value in the **Inherits** field. (Note: this is a random role I added for the sake of this example; also this was added _after_ taking the earlier screenshots, which explains why you're not seeing Roles (1) in the earlier screenshot of Roles related lists.)
 
-![image](https://github.com/user-attachments/assets/8eaf5009-a257-4aa7-81d9-2a72b0790f0d)
+![image](https://github.com/user-attachments/assets/8eaf5009-a257-4aa7-81d9-2a72b0790f0d)'
+
+But **group members** are not inherited. So if you're part of the **Sales** group, you aren't also in the **Software Sales** group. And if you're the **Manager** of a group, you're not necessarily "in" the group either. The **Manager** field simply means you have access to modify the group record and some of its related records (e.g. group members).
 
 
 
