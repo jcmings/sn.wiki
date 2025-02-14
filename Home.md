@@ -17,6 +17,8 @@ In this series, I'll introduce you to ServiceNow and provide an easy-to-understa
 8. [ServiceNow Fundamentals for the Average Joe - Business Rules](https://github.com/jcmings/sn/wiki/ServiceNow-Fundamentals-for-the-Average-Joe-%E2%80%90-Business-Rules)
 9. [ServiceNow Fundamentals for the Average Joe - GlideRecords 101](https://github.com/jcmings/sn/wiki/ServiceNow-Fundamentals-for-the-Average-Joe-%E2%80%90-GlideRecords-101)
 10. [ServiceNow Fundamentals for the Average Joe - Update Sets](https://github.com/jcmings/sn/wiki/ServiceNow-Fundamentals-for-the-Average-Joe-%E2%80%90-Update-Sets/)
+11. [ServiceNow Fundamentals for the Average Joe - Groups and Roles](https://github.com/jcmings/sn/wiki/ServiceNow-Fundamentals-for-the-Average-Joe-%E2%80%90-Groups-and-Roles)
+
 
 ### **More advanced? Check these out:**
 * [My favorite SNUtils slashcommands](https://github.com/jcmings/sn/wiki/My-favorite-SNUtils-slashcommands)
@@ -40,7 +42,6 @@ In this series, I'll introduce you to ServiceNow and provide an easy-to-understa
 * Mass-posting comments from a dashboard
 
 **Upcoming beginner series posts**
-* Groups and roles
 * UI Policies
 * Record producers and catalog items
 * Guided Tours
