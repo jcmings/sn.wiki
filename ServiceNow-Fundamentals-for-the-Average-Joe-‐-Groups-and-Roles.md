@@ -37,27 +37,68 @@ Importantly, the **child groups also inherit the roles from the parent groups**.
 
 So if the **Sales** group has a role, the **Hardware Sales** and **Software Sales** groups will also get that role. In the screenshot below, we're looking at the **Roles** related list on the **Software Sales** group record, and we can tell that role is inherited based on the **true** value in the **Inherits** field. (Note: this is a random role I added for the sake of this example; also this was added _after_ taking the earlier screenshots, which explains why you're not seeing Roles (1) in the earlier screenshot of Roles related lists.)
 
-![image](https://github.com/user-attachments/assets/8eaf5009-a257-4aa7-81d9-2a72b0790f0d)'
+![image](https://github.com/user-attachments/assets/8eaf5009-a257-4aa7-81d9-2a72b0790f0d)
 
 But **group members** are not inherited. So if you're part of the **Sales** group, you aren't also in the **Software Sales** group. And if you're the **Manager** of a group, you're not necessarily "in" the group either. The **Manager** field simply means you have access to modify the group record and some of its related records (e.g. group members).
 
-
-
 ### Some relevant Group tables
 
+* **Groups `[sys_user_group]`** is the highest-level table for groups
+* **Group Members `[sys_user_grmember]`** is a many-to-many table that links a user to a group
+* **Group Roles `[sys_group_has_role]`** is a many-to-many table that links roles to a group
 
 
 ## Roles
 
-A role is what gives you C,R,U,D (create, read, update, delete) access to a table. So a role is technically an access control. We won't dive too deep on the subject of access controls in this post, but just know that roles are what allow you to make edits, insert records, and delete records. 
+A role is what gives you access to a table. Specifically, roles can give you C,R,U,D (Create, read, update, delete) access. The CRUD access is determined by configuration of Access Controls, which we won't be covering in depth in this post. For the purpose of this post, you just need to know that roles are what allow you to edit records, insert records, and/or delete records.
 
-So, in a purely fictional example, a **Table [table]** could have a `reader` role, a `writer` role, a `deleter` role, and a `creator` role. If a user has the `reader` role (which, as we know by now, should be granted via group membership!) and no other roles, they are able to view records, but not update them, delete them, or create them. You can swap out the other verbs for the most part.
+So we'll pick on the role we saw in the **Sales** group example above: **dashboard_admin**. This role, according to its definition on the role record, is intended for dashboard administrators, and grants access to manage all dashboard and dashboard groups. In other words, this role can crate, read, update, and delete dashboards and dashboard groups. (Remember, at the end of the day, dashboard records technically exist on a **table**. So this role can manage records on that _table_.) 
 
-***************no^
+![image](https://github.com/user-attachments/assets/d9f15903-05d6-49fe-93bc-f4e8cc0e2fa8)
 
+You'll notice a few related lists on the role record: 
+* Contains Roles
+* Applications with Role
+* Modules with Role
+* Custom Tables
 
+We'll touch on these each in more detail below.
 
-Some **flows** in **Flow Designer** run as **System User**, while others run as **Logged-in user**. 
+### Roles within roles
+
+Just like groups, roles can contain other roles. In the screenshot above, you can see that the **dashboard_admin** role _contains_ the **analytics_filter_admin** role. This means that if you have **dashboard_admin** you also get **analytics_filter_admin**. Simple as that. This makes it easy to "group" roles together, so that 
+
+### Applications 
+
+Applications are the containers for different functional areas of the platform. It's a bit tricky to explain, so I'll try to use an analogy: in a mall, there are multiple stores, which each have specific purposes. In this mall, you need a key to access each store. If you have the key, you can walk into the store and goof around. If you don't, sorry, but you're not gonna get let in.  
+
+If you think of the mall like a ServiceNow instance, and the store like an Application, you can deduce that you need a key (role) to get in. Certain applications in ServiceNow are limited to certain roles. We can prevent users from even seeing a store (application) when they look at the mall's directory (Filter Navigator) by restricting the visibility to certain roles. This will make more sense in the next section about **Modules**.
+
+### Modules
+
+Modules are the links in the Filter Navigator. See this image for reference:
+
+![image](https://github.com/user-attachments/assets/44e723f0-e1d7-4f8f-83d0-df73f52a1151)
+
+The links to **Business Applications** and **Dashboards** are both modules within the Application Menu **Self-Service**. We can restrict access to certain modules by role. In other words, if you don't have the role, you can't see the link. Same thing with the Application Menu -- we can restrict access to the **Self-Service** application menu by a role. 
+
+You can grant access to an entire application menu or just specific modules. If a user has access to see **Dashboards**, they don't necessarily have access to see **Business Applications**. Same thing with **Self-Service** -- if they have access to see **Self-Service**, that doesn't necessarily mean they can see all of the modules within it. Each module can be controlled individually. 
+
+If this is confusing, just focus on the fact that you can lock down modules with roles.
+
+### Custom tables
+
+Not really sure what this is, and I haven't seen it populated for anything I've worked on. Looks like it has something to do with "subscribed users with role." Ignore it!
+
+### Roles with flows
+
+Not to get too in-depth... but some **flows** in **Flow Designer** run as **System User**, while others run as **Logged-in user**. Basically, **system user** is a service account (not listed on the **User `[sys_user]`** table) that is not impacted by access controls. If your flow calls for a record to get created on a table that a **logged-in user** does not have access to **create** on, the flow will error out.
+
+### Some relevant Role tables
+
+* **Roles `[sys_user_role]`** is the highest-level table for roles
+* **Contained Roles `[sys_user_role_contains]`** tells you if a a role will be inherited by another role
+* **User Roles `[sys_user_has_role]`** is a many-to-many table that links a user to a role
 
 
 ***
