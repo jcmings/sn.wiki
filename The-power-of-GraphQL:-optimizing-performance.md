@@ -47,7 +47,7 @@ First things first, I'm setting up my resolver on the **GraphQL API `[sys_graphq
 
 ![image](https://github.com/user-attachments/assets/04c78b61-7116-45d1-ae3a-73db748f3a42)
 
-I've chosen a name -- **Incident Return GraphQL** -- for this. The **Schema namespace** and **Application namespace** will auto-populate. We'll need to know the *Schema namespace** and **Application namespace** later.
+I've chosen a name -- **Incident Return GraphQL** -- for this. The **Schema namespace** and **Application namespace** will auto-populate. We'll need to know the **Schema namespace** and **Application namespace** later.
 
 The **Schema** itself -- we'll touch on in a sec. Before we do that, let's talk through the bottom-half of the page:
 
@@ -93,7 +93,7 @@ So we've created the resolver, but now we need to connect the pieces. On the thi
 
 That record just looks like this:
 
-![image](https://github.com/user-attachments/assets/4065b4f2-cf48-40a8-a9e2-38f2e4dba122)
+![image](https://github.com/user-attachments/assets/0e608969-5a63-4d33-b9b0-375e01e8f842)
 
 So it basically just tells the system: when you see the query **getAllRecords**, run this server script, and **output** the **Incident** data.
 
@@ -107,7 +107,78 @@ And that triggers the function **lookupRecords**:
 
 ![image](https://github.com/user-attachments/assets/9ac25bbe-a7ac-4b08-b964-2a5219d42fe8)
 
-This function calls the GraphQL API, passing through a few parameters, and gets the data back in the variable **returnedData**. **Please note that the screenshot is cropped -- I will explain in a sec**. Also **note that we are passing $http into the controller**.
+This function calls the GraphQL API, passing through a few parameters, and gets the data back in the variable **returnedData**. The screenshot is cropped on line 8 because it's really long. Also, **note that we are passing $http into the controller**.
+
+So what's going into line 8? Well, we have the **Schema namespace** and **Application namespace** from earlier, we have the query **getAllRecords**, and then we have all of the fields we wanted to get info on in the GraphQL grammar.
+
+Here's my full query string, in a beautified format, which ultimately is condensed into one line for the client script. A quick note -- you can use a tool like [GraphQL Beautifier](https://codebeautify.org/graphql-beautifier) to convert this from one line to multiple (for readability purposes), and then you can paste the formatted output into your URL bar, re-copy it, and paste it into a client script to return it to one line.
+
+```
+query {
+  x700455 {
+    incidentReturnGraphQL {
+      getAllRecords {
+        sys_id {
+          value
+          display_value
+        }
+        number {
+          value
+          display_value
+        }
+        assigned_to {
+          reference {
+            sys_id {
+              value
+              display_value
+            }
+            user_name {
+              value
+              display_value
+            }
+            first_name {
+              value
+              display_value
+            }
+            last_name {
+              value
+              display_value
+            }
+          }
+          value
+          display_value
+        }
+        short_description {
+          value
+          display_value
+        }
+      }
+    }
+  }
+}
+```
+
+This looks like a lot, but all it really is is the schema we worked on earlier. We just walk through each field, and the types of outputs we want for each. Value, display_value. We want the **sys_id** returned, with its **value** and **display_value**. Same thing with **number** and **short_description**. With **assigned_to**, we needed to go a few layers deeper, because in our schema we defined that we would return a **UserReference** and within that, a **User**. 
+
+I made this graphic to try to help explain the layers. We have our greater **Incident** object, which is supported to return a field called **assigned_to**, which has its own output type of **UserReference**. **UserReference** itself will return its own **reference**, a **value**, and **display_value** (as pictured in green). That **reference** to **User** (in orange) has its own set of data that it will return.
+
+![image](https://github.com/user-attachments/assets/ab054362-403c-4eb9-bedd-528513176533)
+
+### But how do we get the user data?
+
+So our **getAllRecords** query is supposed to return **Incidents `[incident]`**. That much should be clear by now. But it's also supposed to return the person **assigned_to** the case. Because this is a reference field, we need to create another scripted resolver and mapping.
+
+So we're creating a **scripted resolver** to **getUser**. In this resolver, we're using a function called `env.getSource().value` to extract the **sys_id** of the assigned_to field, which we'll use to perform a GlideRecord lookup on the **User `[sys_user]`** table. I am not an expert on `getSource()` by any means, but it works for this use case.
+
+![image](https://github.com/user-attachments/assets/e678a091-5501-48c1-a424-1e2ad4c55b54)
+
+And we also create a **mapping** to say that whenever a query indicates we want the reference **UserReference**, run the server script in the above **scripted resolver**. Essentially, we're building in a cascade. So now, when we call our original query, **getAllRecords**, we'll automatically trigger the **getUser** query as well.
+
+![image](https://github.com/user-attachments/assets/223b78ae-c475-41a7-82f8-248143b5dd7f)
+
+
+## A
+
 
 
 
