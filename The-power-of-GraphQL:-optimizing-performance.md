@@ -55,7 +55,7 @@ The **Schema** itself -- we'll touch on in a sec. Before we do that, let's talk 
 
 I am not requiring ACL authorization for this. You could, and you may want to.
 
-### Setting up the schema
+## Setting up the schema
 
 There are two types of requests we can make using GraphQL: a **query** and a **mutation**. Remember, this is an API, so we're able to retrieve and modify information if we want to. Simply put, a **query** will GET information, and a **mutation** can do everything else (update, insert, delete). We aren't going to demo and **mutations** in this post, but they follow a pretty similar structure to everything else.
 
@@ -71,7 +71,7 @@ On line 8, we are saying that we have a **query** set up called **getAllRecords*
 
 Let's talk through how we actually make line 8, the **getAllRecords** query, work.
 
-### Setting up a GraphQL Scripted Resolver
+## Setting up a GraphQL Scripted Resolver
 
 Alright, so we defined some schema early on. We thought about what types of info we want to eventually get back. Ultimately, we're returning a list of incidents, and we want certain fields from that incident. As you saw in the final-state screenshot, all we really need are the incident's **number** and **short description**, but we're actually grabbing more than that (as evidenced by the schema just above this section). Anyway, we will give power to our **query** by creating a **scripted resolver**:
 
@@ -85,7 +85,7 @@ Server-side script! This is where we plug in the server-side code that we'd norm
 
 In this example, I'm looking for P4 incidents (just to cut down the list) and returning the GlideRecord. You could create an object if you wanted and push in the value of different fields from the incident, but this works just fine for me, and saves me some typing.
 
-### Setting up a GraphQL Resolver Mapping
+## Setting up a GraphQL Resolver Mapping
 
 So we've created the resolver, but now we need to connect the pieces. On the third tab of the related lists on our GraphQL API record, called **GraphQL Resolver Mappings**, we'll create a relationship between the resolver we just created and the query in our schema.
 
@@ -177,8 +177,15 @@ And we also create a **mapping** to say that whenever a query indicates we want 
 ![image](https://github.com/user-attachments/assets/223b78ae-c475-41a7-82f8-248143b5dd7f)
 
 
-## A
+### A quick note 
 
+In the example for **getUser** above, we saw the function `env.getSource()` being used. There is also a function called `env.getArguments()` that we can use if we wanted to pass something in via the client script. In our main example, we don't need this function, since we're just clicking a button. But what if we wanted to choose something from a dropdown, and pass that value through to the GraphQL API?
+
+In our **career pathing application** example, this could look like the following: a manager wants to look up the suggested job functions for a specific user. They choose the user in the dropdown. Then, the suggested job functions appear. How would this work?
+
+Well, we would have an `ng-click` event, just like we did before. But in our client script, where we actually trigger the GraphQL with the long query string, we'd also pass through an argument. I'm not actually going to explain all of this in this post, but I mainly wanted to show you that you can use `getArguments()` to extract that value, just like you would use `this.getParameter()` in a script include.
+
+`var param1 = env.getArguments().param_1_name;`
 
 
 
