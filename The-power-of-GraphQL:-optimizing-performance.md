@@ -21,7 +21,7 @@ Another implementation is hoping to show the user a big list of records that the
 
 Presently, when the page is loaded, a GlideRecord query grabs all of the cases and divides the results up into the tabs based on the assignee. Simple enough. However, once this starts to scale, it's likely going to run into performance issues. Imagine if there are 1000 unassigned cases -- this means we have to load and return 1000+ records every time.
 
-So what's a way to get around this big call to the server every time the page loads? Make the server-side call happen **on-demand**. Using an onClick event, we can send the server-side call to the database, and return those 1000 unassigned cases only when they are needed.
+So what's a way to get around this big call to the server every time the page loads? Make the server-side call happen **on-demand** (i.e. when a tab is clicked). Using an onClick event, we can send the server-side call to the database, and return those 1000 unassigned cases (or even set a lower limit to return) only when they are needed. 
 
 So let's see this in action...
 
