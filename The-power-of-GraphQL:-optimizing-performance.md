@@ -177,15 +177,55 @@ And we also create a **mapping** to say that whenever a query indicates we want 
 ![image](https://github.com/user-attachments/assets/223b78ae-c475-41a7-82f8-248143b5dd7f)
 
 
-### A quick note 
+### (Optional) Passing through a parameter 
 
 In the example for **getUser** above, we saw the function `env.getSource()` being used. There is also a function called `env.getArguments()` that we can use if we wanted to pass something in via the client script. In our main example, we don't need this function, since we're just clicking a button. But what if we wanted to choose something from a dropdown, and pass that value through to the GraphQL API?
 
 In our **career pathing application** example, this could look like the following: a manager wants to look up the suggested job functions for a specific user. They choose the user in the dropdown. Then, the suggested job functions appear. How would this work?
 
-Well, we would have an `ng-click` event, just like we did before. But in our client script, where we actually trigger the GraphQL with the long query string, we'd also pass through an argument. I'm not actually going to explain all of this in this post, but I mainly wanted to show you that you can use `getArguments()` to extract that value, just like you would use `this.getParameter()` in a script include.
+Well, in our widget, we would have an `ng-click` event where we'd pass through a parameter. In our client script, where we actually trigger the GraphQL with the long query string, we'd also pass through that parameter, using some clever quotations and concatenations to pass through the value as a string (which we'll touch on just below this screenshot):
 
-`var param1 = env.getArguments().param_1_name;`
+![image](https://github.com/user-attachments/assets/1735321c-45fb-4ef6-8b26-d15e8d69ab36)
+
+We'd also have to update our schema in our **GraphQL API** record so that it accepts a parameter. We include the parameter name and define its type. Note that this parameter name must match what we used in the client script (well technically, vice versa, but I'm showing you out of order here).
+
+![image](https://github.com/user-attachments/assets/6cc7f911-1595-4c7e-8fa9-1bfbeb35a116)
+
+And then in our **getAllRecords** resolver, we'd receive that parameter using `getArguments()`.
+
+![image](https://github.com/user-attachments/assets/013a2248-2b6e-4945-ae63-b75d36c5f1b6)
+
+**Note:** I am skipping an important `if` check here to check if the **user_sys_id** was even passed through. I'd recommend including that. 
+
+## Getting this to actually display
+
+Ok, we've got all the back-end pieces stood up. Now we just need to set up the `ng-repeat` on our table to make this actually display in our widget. 
+
+![image](https://github.com/user-attachments/assets/0619469d-a9d9-4c93-b183-9cd2eda95e65)
+
+In the client script, we're getting the data back as **returnedData**. This is an array of objects. We're storing that in **c.incidents** and then accessing that array in our HTML. For cleanliness, we've set our table up so that if there's no data, we see a nice "No data" message. We do this by checking for the presence or length of **c.incidents**.
+
+In our `ng-repeat`, we're looping through all of the items in the array. Each **incident** in **c.incidents**. We then say we want to display the **display_value** of the number. Remember, we set up a **DisplayableString** earlier, so we need to dot-walk one layer deeper than just **incident.number**.
+
+That's pretty much it... if you are running into issues, I'd recommend checking out the debugging tips below. If you're not running into any issues, still check that out.
+
+# Debugging tips
+
+## Developer console 
+
+Probably the most helpful tool for you when you're running into issues will be the **Network tab of your Developer Console**. When you trigger the GraphQL -- like I have done by clicking the button -- you will see a row called **graphql** appear in the console.
+
+![image](https://github.com/user-attachments/assets/0202afe7-6042-4334-a8ff-a80ec62d7d52)
+
+Click into that row and you can see a bunch more details. I like to pay particular attention to the **Preview** tab. This is where you can quickly see if you have any errors. For instance, you can see I have an error here because I spelled my query name wrong in my client script:
+
+![image](https://github.com/user-attachments/assets/d00ef809-706a-4c5f-b9bd-55a4a16ee10d)
+
+Once that's corrected (and the page has been reloaded), my **Preview** tab looks different. In this screenshot, you can see  my query was a success, and I have my response object:
+
+![image](https://github.com/user-attachments/assets/5f12da0c-c630-4a24-8e4c-872965bd84a8)
 
 
+
+## GraphQL syntax
 
