@@ -29,7 +29,7 @@ So let's see this in action...
 
 Fortunately, GraphQL is already set up in your instance on the **GraphQL APIs `[sys_graphql_schema]`** table. All you have to do is create a few records and we'll be good as gold. So let's use a fictional example, where we want to click a button and see a list of cases, and actually implement GraphQL.
 
-All of the code that powers the below will be included in a separate wiki post. You can find the link at the bottom of the document.
+All of the code that powers the below will be included in a [separate wiki post](https://github.com/jcmings/sn/wiki/GraphQL-%E2%80%90-Code-Snippets). You can find the link at the bottom of the document.
 
 ## What this will look like 
 
@@ -253,7 +253,7 @@ ChatGPT is your best friend.
 
 # The code for all of this
 
-I've pasted all of the code for this project in this wiki post. Know that you will have to swap out things like the **Schema namespace** and **Application namespace** with your own values.
+I've pasted [all of the code for this project in this wiki post](https://github.com/jcmings/sn/wiki/GraphQL-%E2%80%90-Code-Snippets). Know that you will have to swap out things like the **Schema namespace** and **Application namespace** with your own values.
 
 Good luck!
 
