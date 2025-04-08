@@ -63,4 +63,8 @@ I've left comments along each of these lines with some more info. Read through i
 
 ![image](https://github.com/user-attachments/assets/09be4cf0-f41a-465b-ac06-a66c5d7e1163)
 
+The syntax of the schema basically is **field : output** (this makes more sense as you look towards the bottom of the screenshot). The **field** should always match the **system name**, AKA **column name**, for a field in the database. So, for the field **Assigned to**, this would be **assigned_to**. 
 
+The **output** can have varying types. In the example above, you can see we created a type called **DisplayableString**. This is so we can access both a **value** and **display_value**. Both of these are of type **String**. It isn't necessary to use **DisplayableString** like I did, but that's what I was taught to do, and I like it.
+
+On line 8, we are basically saying that we have a **query** set up called **getAllRecords**. That **query** will return a **list** of **Incidents**. The type **Incident** gets defined on line 21. So when we query **getAllRecords**, we'll essentially receive back an array of objects with sys_id's, numbers, assignees, and short descriptions.
