@@ -21,6 +21,7 @@ In this series, I'll introduce you to ServiceNow and provide an easy-to-understa
 
 
 ### **More advanced? Check these out:**
+* [The power of GraphQL: optimizing performance](https://github.com/jcmings/sn/wiki/The-power-of-GraphQL:-optimizing-performance) | ([Code snippets](https://github.com/jcmings/sn/wiki/GraphQL-%E2%80%90-Code-Snippets))
 * [My favorite SNUtils slashcommands](https://github.com/jcmings/sn/wiki/My-favorite-SNUtils-slashcommands)
 * [Built‐in commands (cancel_my_transaction.do and cache.do)](https://github.com/jcmings/sn/wiki/Built%E2%80%90in-commands-(cancel_my_transaction.do-and-cache.do))
 * [Troubleshooting with built‐in debug tools](https://github.com/jcmings/sn/wiki/Troubleshooting-with-built%E2%80%90in-debug-tools)
@@ -36,7 +37,6 @@ In this series, I'll introduce you to ServiceNow and provide an easy-to-understa
 * [Accessing the to‐be sys_id on a catalog item](https://github.com/jcmings/sn/wiki/Accessing-the-to%E2%80%90be-sys_id-on-a-catalog-item)
 
 **Upcoming posts**
-* The power of GraphQL: optimizing performance
 * Reporting on metrics
 * The importance of keeping good documentation
 * Mass-posting comments from a dashboard
