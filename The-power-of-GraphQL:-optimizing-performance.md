@@ -217,7 +217,7 @@ Probably the most helpful tool for you when you're running into issues will be t
 
 ![image](https://github.com/user-attachments/assets/0202afe7-6042-4334-a8ff-a80ec62d7d52)
 
-Click into that row and you can see a bunch more details. I like to pay particular attention to the **Preview** tab. This is where you can quickly see if you have any errors. For instance, you can see I have an error here because I spelled my query name wrong in my client script:
+Click into that row and you can see a bunch more details. I like to pay particular attention to the **Preview** tab. This is where you can quickly see if you have any errors. Usually, the response will tell you exactly what your error is (and if you're unsure, you can Google it). For instance, you can see I have an error here because I spelled my query name wrong in my client script:
 
 ![image](https://github.com/user-attachments/assets/d00ef809-706a-4c5f-b9bd-55a4a16ee10d)
 
@@ -232,7 +232,30 @@ You can also refer to the **Response** tab to see the formatted response object:
 
 ## GraphQL records
 
-Sometimes, your Network tab may show you getting a response object, but there may be an issue with one of the fields. For example, while I was building this out, I got response objects that showed no errors at the top-level, but when I expanded the object tree/viewed the data in the **Response** tab of the developer console, I saw `null` as value in my **assigned_to** field.
+Sometimes, your Network tab may show you getting a response object, but there may be an issue with one of the fields in the object. For example, while I was building this out, I got response objects that showed no errors at the top-level, but when I expanded the object tree/viewed the data in the **Response** tab of the developer console, I saw `null` as the response in my **assigned_to** field.
 
-What this tells me is that I need to 
+What this told me is that I needed to validate that my **resolvers** and **mappings** were all set up correctly. So I double-checked my resolver was there and then realized that I didn't create a **mapping** yet. This is a super simple mistake, but it can drive you crazy. So make sure to check you've created mappings!
+
+Also, make sure to check that your schema makes sense. This is for both the schema of the **GraphQL API** record and for your query string in your **client script**. Remember that you can use the [GraphQL Beautifier](https://codebeautify.org/graphql-beautifier) tool to see if your grammar is correct. You'll also probably see a warning in your client script code editor if you're missing a `}` or have an extra `"` somewhere. When in doubt, know that you can use a tool like ChatGPT to create your query string for you. Simply paste in your schema and ask it to convert to a GraphQL query string.
+
+## Server script
+
+Check to see if your server script works in Background Scripts! This is another prominent source of error. 
+
+## Google
+
+Google is your friend.
+
+## ChatGPT
+
+ChatGPT is your best friend.
+
+
+# The code for all of this
+
+I've pasted all of the code for this project in this wiki post. Know that you will have to swap out things like the **Schema namespace** and **Application namespace** with your own values.
+
+Good luck!
+
+
 
