@@ -78,3 +78,85 @@ api.controller=function($http) {
 
 };
 ```
+
+# GraphQL code
+
+## Schema
+```
+# Comment using a single hashtag
+schema {
+    query: Query
+    mutation: Mutation
+}
+
+type Query { # Queries are used to GET the record
+	getAllRecords: [Incident] # This means we want to return a list of incidents
+	
+}
+
+type Mutation { # Mutations are used for inserts, updates, deletes
+    #implement here...
+}
+
+type DisplayableString { # We use this because we want a display value and system value
+	value: String # Here we just defined that the response for the 'value' should be a String
+	display_value: String
+}
+
+type Incident {
+	sys_id: DisplayableString # This will "tree" one layer farther down to display value + displayValue from line 16
+	number: DisplayableString
+	assigned_to: UserReference # We want the response to be a reference to User
+	short_description: DisplayableString
+}
+
+# We have a UserReference type, which itself contains a reference to the final object of User
+# This can get us a display value of the user reference (e.g. their full name) and then "tree" one layer further with the reference
+type UserReference {
+	reference: User
+	value: String
+	display_value: String
+}
+
+type User { # This is where we define the types of data we want back on the actual user
+	sys_id: DisplayableString
+	user_name: DisplayableString
+	first_name: DisplayableString
+	last_name: DisplayableString
+}
+```
+
+## getAllRecords Scripted Resolver
+```
+(function process(/*ResolverEnvironment*/ env) {
+
+    // implement data resolver here
+	var gr = new GlideRecord('incident');
+	gr.addEncodedQuery('priority=4');
+	gr.query();
+
+	return gr;
+
+})(env);
+```
+
+## getUser Scripted Resolver
+```
+(function process(/*ResolverEnvironment*/ env) {
+
+    // implement data resolver here
+	var gr;
+	var userId = env.getSource().value;
+	
+	if (userId) {		
+		gr = new GlideRecord('sys_user');
+		gr.addQuery('sys_id', userId);
+		gr.query();
+	}
+	
+	return gr;
+
+})(env);
+```
+
+
