@@ -58,6 +58,7 @@ button {
 ```
 
 ## Client script
+**NOTE:** We are passing through `$http` in the controller!
 ```
 api.controller=function($http) {
 	/* widget controller */
