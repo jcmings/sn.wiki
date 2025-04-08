@@ -55,6 +55,8 @@ The **Schema** itself -- we'll touch on in a sec. Before we do that, let's talk 
 
 I am not requiring ACL authorization for this. You could, and you may want to.
 
+There are a few related lists. We will talk through the first and third tabs later in this post.
+
 ## Setting up the schema
 
 There are two types of requests we can make using GraphQL: a **query** and a **mutation**. Remember, this is an API, so we're able to retrieve and modify information if we want to. Simply put, a **query** will GET information, and a **mutation** can do everything else (update, insert, delete). We aren't going to demo and **mutations** in this post, but they follow a pretty similar structure to everything else.
