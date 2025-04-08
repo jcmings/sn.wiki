@@ -4,7 +4,7 @@ Alright. Let's talk GraphQL (in the context of ServiceNow). I am not an expert o
 
 GraphQL allows you to make server-side calls **on demand**. Think about this for a second. We'll apply it to two real world scenarios that I have faced in two separate ServiceNow implementations. I'll describe each in a section, and then talk about how GraphQL did, and can, optimize performance.
 
-## In a career-pathing application
+## In a career pathing application
 
 One of the implementations I supported was for a career pathing application. You navigate to a service portal page, where you can see a list of 900+ skills that you can tag to your profile. After you tag the skills to your profile, some behind-the-scenes magic performs some calculations, and recommends a few different "job functions" that may be relevant to you. For example, if I tagged that I was good at **508 Compliance** and **User Experience**, I might be recommended a "job function" of being a **508 Compliance Tester**. Or, if I said that I was good at **JavaScript** and **HTML**, I might be recommended a **Developer** job function.
 
