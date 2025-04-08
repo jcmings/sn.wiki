@@ -95,5 +95,19 @@ That record just looks like this:
 
 ![image](https://github.com/user-attachments/assets/4065b4f2-cf48-40a8-a9e2-38f2e4dba122)
 
+So it basically just tells the system: when you see the query **getAllRecords**, run this server script, and **output** the **Incident** data.
+
+### Setting up the client script
+
+So now we're in a custom widget, in the Widget Editor, and we're going to bring this to life. We have a button in our HTML which has an **ng-click**:
+
+![image](https://github.com/user-attachments/assets/3e5cd55d-35fe-496d-b664-4bb0672caa0d)
+
+And that triggers the function **lookupRecords**:
+
+![image](https://github.com/user-attachments/assets/9ac25bbe-a7ac-4b08-b964-2a5219d42fe8)
+
+This function calls the GraphQL API, passing through a few parameters, and gets the data back in the variable **returnedData**. **Please note that the screenshot is cropped -- I will explain in a sec**. Also **note that we are passing $http into the controller**.
+
 
 
