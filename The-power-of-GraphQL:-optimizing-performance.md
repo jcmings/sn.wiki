@@ -257,7 +257,7 @@ ChatGPT is your best friend.
 
 I've pasted [all of the code for this project in this wiki post](https://github.com/jcmings/sn/wiki/GraphQL-%E2%80%90-Code-Snippets). Know that you will have to swap out things like the **Schema namespace** and **Application namespace** with your own values.
 
-Good luck!
+Good luck! And a special shout out to my colleague Robert P. for his expertise and guidance.
 
 
 
