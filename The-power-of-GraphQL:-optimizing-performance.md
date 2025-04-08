@@ -63,8 +63,37 @@ I've left comments along each of these lines with some more info. Read through i
 
 ![image](https://github.com/user-attachments/assets/09be4cf0-f41a-465b-ac06-a66c5d7e1163)
 
-The syntax of the schema basically is **field : output** (this makes more sense as you look towards the bottom of the screenshot). The **field** should always match the **system name**, AKA **column name**, for a field in the database. So, for the field **Assigned to**, this would be **assigned_to**. 
+The syntax of the schema is basically `input: output`. For the examples towards the bottom of the screenshot, our **inputs** are **field names**. These always match **system name**, AKA **column name**, for a field in the database. On line 37, for example, we see for the **sys_id** field, we are getting back an object (DisplayableString) of its value and display value. (In this example with **sys_id**, both the **value** and **display_value** will obviously be the same. But for our **assigned_to** input, on line 24, we will eventually get a **value** and **display_value** that are different: a sys_id and a user's display name.)
 
-The **output** can have varying types. In the example above, you can see we created a type called **DisplayableString**. This is so we can access both a **value** and **display_value**. Both of these are of type **String**. It isn't necessary to use **DisplayableString** like I did, but that's what I was taught to do, and I like it.
+The **output** can have varying types. In the example above, on line 16, you can see we created a type called **DisplayableString**. This is so we can access both a **value** and **display_value**. Both of these are of type **String**. It isn't necessary to use **DisplayableString** like I did, but that's what I was taught to do, and I like it.
 
-On line 8, we are basically saying that we have a **query** set up called **getAllRecords**. That **query** will return a **list** of **Incidents**. The type **Incident** gets defined on line 21. So when we query **getAllRecords**, we'll essentially receive back an array of objects with sys_id's, numbers, assignees, and short descriptions.
+On line 8, we are saying that we have a **query** set up called **getAllRecords**. That **query** will return a **list** of **Incidents**. The type **Incident** gets defined on line 21. So when we query **getAllRecords**, we'll essentially receive back an array of objects with sys_id's, numbers, assignees, and short descriptions.
+
+Let's talk through how we actually make line 8, the **getAllRecords** query, work.
+
+### Setting up a GraphQL Scripted Resolver
+
+Alright, so we defined some schema early on. We thought about what types of info we want to eventually get back. Ultimately, we're returning a list of incidents, and we want certain fields from that incident. As you saw in the final-state screenshot, all we really need are the incident's **number** and **short description**, but we're actually grabbing more than that (as evidenced by the schema just above this section). Anyway, we will give power to our **query** by creating a **scripted resolver**:
+
+![image](https://github.com/user-attachments/assets/0ef9037d-260a-49bd-9f4b-31e32888417b)
+
+Opening that record, we see...
+
+![image](https://github.com/user-attachments/assets/4fee96f8-5b2f-47bb-b0ea-4a15b0030ee4)
+
+Server-side script! This is where we plug in the server-side code that we'd normally put into a widget. So this kinda makes GraphQL a script include, if you think about it. 
+
+In this example, I'm looking for P4 incidents (just to cut down the list) and returning the GlideRecord. You could create an object if you wanted and push in the value of different fields from the incident, but this works just fine for me, and saves me some typing.
+
+### Setting up a GraphQL Resolver Mapping
+
+So we've created the resolver, but now we need to connect the pieces. On the third tab of the related lists on our GraphQL API record, called **GraphQL Resolver Mappings**, we'll create a relationship between the resolver we just created and the query in our schema.
+
+![image](https://github.com/user-attachments/assets/b0536be6-97c9-4f44-8517-e4026b28271b)
+
+That record just looks like this:
+
+![image](https://github.com/user-attachments/assets/4065b4f2-cf48-40a8-a9e2-38f2e4dba122)
+
+
+
