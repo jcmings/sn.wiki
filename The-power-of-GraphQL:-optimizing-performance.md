@@ -59,7 +59,7 @@ There are a few related lists. We will talk through the first and third tabs lat
 
 ## Setting up the schema
 
-There are two types of requests we can make using GraphQL: a **query** and a **mutation**. Remember, this is an API, so we're able to retrieve and modify information if we want to. Simply put, a **query** will GET information, and a **mutation** can do everything else (update, insert, delete). We aren't going to demo and **mutations** in this post, but they follow a pretty similar structure to everything else.
+There are two types of requests we can make using GraphQL: a **query** and a **mutation**. Remember, this is an API, so we're able to retrieve and modify information if we want to. Simply put, a **query** will GET information, and a **mutation** can do everything else (update, insert, delete). We aren't going to demo any **mutations** in this post, but they follow a pretty similar structure to the query stuff.
 
 I've left comments along each of these lines with some more info. Read through it, and I'll meet you below the screenshot.
 
@@ -111,7 +111,7 @@ And that triggers the function **lookupRecords**:
 
 This function calls the GraphQL API, passing through a few parameters, and gets the data back in the variable **returnedData**. The screenshot is cropped on line 8 because it's really long. Also, **note that we are passing $http into the controller**.
 
-So what's going into line 8? Well, we have the **Schema namespace** and **Application namespace** from earlier, we have the query **getAllRecords**, and then we have all of the fields we wanted to get info on in the GraphQL grammar.
+So what's going into line 8? Well, we have the **Schema namespace** and **Application namespace** from earlier, we have the query **getAllRecords**, and then we have all of the fields we wanted to get info on in the GraphQL grammar. **Note:** if we wanted to do a mutation instead, we'd replace `'query { x700455 { incidentReturnGraphQL...` with `'mutation { x700455 { incidentReturnGraphQL...`.
 
 Here's my full query string, in a beautified format, which ultimately is condensed into one line for the client script. A quick note -- you can use a tool like [GraphQL Beautifier](https://codebeautify.org/graphql-beautifier) to convert this from one line to multiple (for readability purposes), and then you can paste the formatted output into your URL bar, re-copy it, and paste it into a client script to return it to one line.
 
