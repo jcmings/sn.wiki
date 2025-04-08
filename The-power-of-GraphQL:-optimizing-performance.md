@@ -213,7 +213,7 @@ That's pretty much it... if you are running into issues, I'd recommend checking 
 
 ## Developer console 
 
-Probably the most helpful tool for you when you're running into issues will be the **Network tab of your Developer Console**. When you trigger the GraphQL -- like I have done by clicking the button -- you will see a row called **graphql** appear in the console.
+Probably the most helpful tool for you when you're running into issues will be the **Network tab of your Developer Console**. When you trigger the GraphQL -- like I have done by clicking the button -- you will see a row called **graphql** appear in the console. 
 
 ![image](https://github.com/user-attachments/assets/0202afe7-6042-4334-a8ff-a80ec62d7d52)
 
@@ -225,7 +225,14 @@ Once that's corrected (and the page has been reloaded), my **Preview** tab looks
 
 ![image](https://github.com/user-attachments/assets/5f12da0c-c630-4a24-8e4c-872965bd84a8)
 
+You can also refer to the **Response** tab to see the formatted response object:
+
+![image](https://github.com/user-attachments/assets/2e85dd0b-2153-463d-a3b3-9a4f75281893)
 
 
-## GraphQL syntax
+## GraphQL records
+
+Sometimes, your Network tab may show you getting a response object, but there may be an issue with one of the fields. For example, while I was building this out, I got response objects that showed no errors at the top-level, but when I expanded the object tree/viewed the data in the **Response** tab of the developer console, I saw `null` as value in my **assigned_to** field.
+
+What this tells me is that I need to 
 
