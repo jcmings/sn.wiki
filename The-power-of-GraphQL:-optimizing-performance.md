@@ -260,6 +260,11 @@ You can also refer to the **Response** tab to see the formatted response object:
 
 ![image](https://github.com/user-attachments/assets/2e85dd0b-2153-463d-a3b3-9a4f75281893)
 
+## Script debugger
+
+Similar to the developer console, this one will be super helpful for most folks. I explain how to use the debugger in detail in the [more on `getSource()` section above](https://github.com/jcmings/sn/wiki/The-power-of-GraphQL%3A-optimizing-performance/#more-on-getsource). You can set breakpoints and see objects returned in real-time.
+
+This is particularly helpful if you have a cascaded query, like my **getUser** query. 
 
 ## GraphQL records
 
