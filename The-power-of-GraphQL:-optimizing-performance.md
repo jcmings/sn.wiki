@@ -2,7 +2,7 @@ Alright. Let's talk GraphQL (in the context of ServiceNow). I am not an expert o
 
 # The benefit of GraphQL
 
-GraphQL allows you to make server-side calls **on demand**. Think about this for a second. We'll apply it to two real world scenarios that I have faced in two separate ServiceNow implementations. I'll describe each in a section, and then talk about how GraphQL did, and can, optimize performance.
+GraphQL allows you to make server-side calls **on demand**. It also allows you to **specify exactly which fields you need**. Think about this for a second. We'll apply it to two real world scenarios that I have faced in two separate ServiceNow implementations. I'll describe each in a section, and then talk about how GraphQL did, and can, optimize performance.
 
 ## In a career pathing application
 
@@ -170,7 +170,7 @@ I made this graphic to try to help explain the layers. We have our greater **Inc
 
 So our **getAllRecords** query is supposed to return **Incidents `[incident]`**. That much should be clear by now. But it's also supposed to return the person **assigned_to** the case. Because this is a reference field, we need to create another scripted resolver and mapping.
 
-So we're creating a **scripted resolver** to **getUser**. In this resolver, we're using a function called `env.getSource().value` to extract the **sys_id** of the assigned_to field, which we'll use to perform a GlideRecord lookup on the **User `[sys_user]`** table. I am not an expert (I am barely a beginner) on `getSource()` by any means, but it's able to get us the reference field's value.
+So we're creating a **scripted resolver** to **getUser**. In this resolver, we're using a function called `env.getSource()` to extract the **sys_id** of the assigned_to field, which we'll use to perform a GlideRecord lookup on the **User `[sys_user]`** table. The `getSource()` function essentially jumps up one level in the schema to get you a value. We are using `.value` here as well -- which I'll explain below.
 
 ![image](https://github.com/user-attachments/assets/e678a091-5501-48c1-a424-1e2ad4c55b54)
 
@@ -178,6 +178,9 @@ And we also create a **mapping** to say that whenever a query indicates we want 
 
 ![image](https://github.com/user-attachments/assets/223b78ae-c475-41a7-82f8-248143b5dd7f)
 
+### More on `getSource()`
+
+asdf
 
 ### (Optional) Passing through a parameter 
 
