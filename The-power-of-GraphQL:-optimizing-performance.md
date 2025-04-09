@@ -71,7 +71,11 @@ The **output** can have varying types. In the example above, on line 16, you can
 
 On line 8, we are saying that we have a **query** set up called **getAllRecords**. That **query** will return a **list** of **Incidents**. The type **Incident** gets defined on line 21. So when we query **getAllRecords**, we'll essentially receive back an array of objects with sys_id's, numbers, assignees, and short descriptions.
 
-Let's talk through how we actually make line 8, the **getAllRecords** query, work.
+One last thing to touch on here is why we have a **UserReference** object _AND_ a **User** object. When we query for our incidents in the **getAllRecords** query, we're GlideRecord-ing into **Incident `[incident]`**. So we have all of the fields (that we asked for) with their values and display values. This includes **assigned_to** -- we have its value and display value, thanks to lines 32 and 33. These two lines (32 and 33) will typically be enough -- the sys_id and name of the user. Pretend for a second that line 31, `reference: User`, was not there. If this was the case, that means we've only made one hit onto the database -- one GlideRecord, into **Incident `[incident]`**.
+
+Sometimes we may need to go a layer deeper and get values from the actual **User `[sys_user]`** record. Maybe we need _just_ their first name -- we don't want it combined with their last name. This is why we have line 31. Line 31 pretty much signifies that we're going to hit the database a second time. So we'll GlideRecord into both **Incident `[incident]`** and **User `[sys_user]`**. If we didn't have that `reference: User` field, we wouldn't have to make this second hit on the database. In the example we're using for this post, we actually don't _need_ to GlideRecord further into the user, since all we need is the user's sys_id (read: line 32), but I'm including it as an example anyway.
+
+Now, let's talk through how we actually make line 8, the **getAllRecords** query, work.
 
 ## Setting up a GraphQL Scripted Resolver
 
@@ -170,7 +174,7 @@ I made this graphic to try to help explain the layers. We have our greater **Inc
 
 So our **getAllRecords** query is supposed to return **Incidents `[incident]`**. That much should be clear by now. But it's also supposed to return the person **assigned_to** the case. Because this is a reference field, we need to create another scripted resolver and mapping.
 
-So we're creating a **scripted resolver** to **getUser**. In this resolver, we're using a function called `env.getSource()` to extract the **sys_id** of the assigned_to field, which we'll use to perform a GlideRecord lookup on the **User `[sys_user]`** table. The `getSource()` function essentially jumps up one level in the schema to get you a value. We are using `.value` here as well -- which I'll explain below.
+So we're creating a **scripted resolver** to **getUser**. In this resolver, we're using a function called `env.getSource()` to extract the **sys_id** of the assigned_to field, which we'll use to perform a GlideRecord lookup on the **User `[sys_user]`** table. The `getSource()` function essentially jumps up one level in the schema to get you a value. We are using `.value` here as well -- which I'll explain in [a section below](https://github.com/jcmings/sn/wiki/The-power-of-GraphQL%3A-optimizing-performance/#more-on-getsource).
 
 ![image](https://github.com/user-attachments/assets/e678a091-5501-48c1-a424-1e2ad4c55b54)
 
@@ -180,7 +184,29 @@ And we also create a **mapping** to say that whenever a query indicates we want 
 
 ### More on `getSource()`
 
-asdf
+`getSource()` allows us to jump one layer up and grab a value. In our particular example, we're doing a `getSource().value`, but you won't necessarily always have to append `.value` to your function. Because of how I set up my schema, I did, and I'll explain how you can figure out what you need to do below.
+
+First things first, I am in my **getUser** resolver. I know I need to be here because this query cascades from my original query, *getAllRecords** (where we get the Incident data, including... you guessed it, the assigned_to user). On line 2, I've created a variable called `test` and set it to `env.getSource()`. I've also set a **breakpoint** on this line by clicking to the left of the line marker.
+
+![image](https://github.com/user-attachments/assets/582d3285-c80a-47e1-94f1-ed4845652d08)
+
+The next thing I'm going to do is click on the little bug icon -- far right, highlighted in a red box. That's going to pop-up our **script debugger** which will help us identify the objects returned to us.
+
+![image](https://github.com/user-attachments/assets/505cbf32-4186-4c97-878f-2fbf2a323bd3)
+
+I'll then go to my widget and click on the **Load records** button:
+
+![image](https://github.com/user-attachments/assets/a7b5cf1b-c301-44a7-9476-ae4dee3fe674)
+
+When I do that, my **script debugger** will show that the script was fired. Because we set that breakpoint, it will break on line 2, and we'll need to **step into the next function** by clicking the down arrow highlighted in a red box here:
+
+![image](https://github.com/user-attachments/assets/91ae02fe-b9fa-497a-a77a-81860570bb23)
+
+Once we open up our **test** object, we can see that the **value** field is storing a sys_id. This is what we want, as this is what the **getUser** function is expecting in the variable `userId`. Therefore, this tells us that we need to append `.value` to `getSource()`.
+
+![image](https://github.com/user-attachments/assets/eca13330-3c8a-4993-a481-ee6c9d1ed145)
+
+Now that we've figured this out, we can remove our breakpoint, remove our line 2, and save our record. We'll be good to go using `getSource().value` for our function.
 
 ### (Optional) Passing through a parameter 
 
