@@ -35,6 +35,7 @@ In this series, I'll introduce you to ServiceNow and provide an easy-to-understa
 * [A brief intro to GlideAjax](https://github.com/jcmings/sn/wiki/A-brief-intro-to-GlideAjax)
 * [Super cool feature ‐ setting catalog item variables from URL](https://github.com/jcmings/sn/wiki/Super-cool-feature-%E2%80%90-setting-catalog-item-variables-from-URL)
 * [Accessing the to‐be sys_id on a catalog item](https://github.com/jcmings/sn/wiki/Accessing-the-to%E2%80%90be-sys_id-on-a-catalog-item)
+* [Adding icons next to fields](https://github.com/jcmings/sn/wiki/Adding-icons-next-to-fields)
 
 **Upcoming posts**
 * Reporting on metrics
