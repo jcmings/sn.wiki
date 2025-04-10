@@ -16,7 +16,7 @@ This is super easy to set up. I set it up in an onLoad client script -- I'd reco
 
 ![image](https://github.com/user-attachments/assets/3b697b1b-a602-41c8-9011-b7078a0fa203)
 
-Using the syntax `g_form.addDecortation(<field_name>, <icon_name>, <hover-over-text>, <color (optional)>`, we can easily add our decorations. Each of these values, as you can see in the screenshot, should be inputted as a string. 
+Using the syntax `g_form.addDecoration(<field_name>, <icon_name>, <hover-over-text>, <color (optional)>`, we can easily add our decorations. Each of these values, as you can see in the screenshot, should be inputted as a string. 
 
 Also, quick reminder that you can check out what parameters to pass through by hovering over the box on the function name. The fourth value in this is seemingly optional -- but OP (Robert from the Community post) included it, and it looks great to me.
 
