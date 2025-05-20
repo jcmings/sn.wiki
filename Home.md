@@ -36,6 +36,7 @@ In this series, I'll introduce you to ServiceNow and provide an easy-to-understa
 * [Super cool feature ‐ setting catalog item variables from URL](https://github.com/jcmings/sn/wiki/Super-cool-feature-%E2%80%90-setting-catalog-item-variables-from-URL)
 * [Accessing the to‐be sys_id on a catalog item](https://github.com/jcmings/sn/wiki/Accessing-the-to%E2%80%90be-sys_id-on-a-catalog-item)
 * [Adding icons next to fields](https://github.com/jcmings/sn/wiki/Adding-icons-next-to-fields)
+* [Reference qualifier with a script include ‐ filtering User to Group Member](https://github.com/jcmings/sn/wiki/Reference-qualifier-with-a-script-include-%E2%80%90-filtering-User-to-Group-Member)
 
 **Upcoming posts**
 * Reporting on metrics
