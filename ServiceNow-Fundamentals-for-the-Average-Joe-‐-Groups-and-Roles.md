@@ -66,7 +66,7 @@ We'll touch on these each in more detail below.
 
 ### Roles within roles
 
-Just like groups, roles can contain other roles. In the screenshot above, you can see that the **dashboard_admin** role _contains_ the **analytics_filter_admin** role. This means that if you have **dashboard_admin** you also get **analytics_filter_admin**. Simple as that. This makes it easy to "group" roles together, so that 
+Just like groups, roles can contain other roles. In the screenshot above, you can see that the **dashboard_admin** role _contains_ the **analytics_filter_admin** role. This means that if you have **dashboard_admin** you also get **analytics_filter_admin**. Simple as that. This makes it easy to "group" roles together, so that you only have to grant one to also grant its related roles. Therefore, you can grant the top-level role and ensure that the child roles will carry.
 
 ### Applications 
 
