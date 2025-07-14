@@ -52,7 +52,7 @@ But **group members** are not inherited. So if you're part of the **Sales** grou
 
 A role is what gives you access to a table. Specifically, roles can give you C,R,U,D (Create, read, update, delete) access. The CRUD access is determined by configuration of Access Controls, which we won't be covering in depth in this post. For the purpose of this post, you just need to know that roles are what allow you to edit records, insert records, and/or delete records.
 
-So we'll pick on the role we saw in the **Sales** group example above: **dashboard_admin**. This role, according to its definition on the role record, is intended for dashboard administrators, and grants access to manage all dashboard and dashboard groups. In other words, this role can crate, read, update, and delete dashboards and dashboard groups. (Remember, at the end of the day, dashboard records technically exist on a **table**. So this role can manage records on that _table_.) 
+So we'll pick on the role we saw in the **Sales** group example above: **dashboard_admin**. This role, according to its definition on the role record, is intended for dashboard administrators, and grants access to manage all dashboard and dashboard groups. In other words, this role can create, read, update, and delete dashboards and dashboard groups. (Remember, at the end of the day, dashboard records technically exist on a **table**. So this role can manage records on that _table_.) 
 
 ![image](https://github.com/user-attachments/assets/d9f15903-05d6-49fe-93bc-f4e8cc0e2fa8)
 
