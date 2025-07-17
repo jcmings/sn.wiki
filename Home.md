@@ -44,6 +44,6 @@ In this series, I'll introduce you to ServiceNow and provide an easy-to-understa
 * Mass-posting comments from a dashboard
 
 **Upcoming beginner series posts**
-* UI Policies
+* UI Policies <-- coming soon!
 * Record producers and catalog items
 * Guided Tours
