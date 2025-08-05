@@ -82,9 +82,9 @@ These are a few of my favorite scripting methods. Most of them are self-explanat
 * `setVisible()`
 * `setDisplay()`
 * `setLabelOf()`
-* `addErrorMessage()`
-* `addInfoMessage()`
-* `showFieldMsg()`
+* `addErrorMessage()` --> red box at the top of the screen
+* `addInfoMessage()` --> blue box at the top of the screen
+* `showFieldMsg()` --> displays right at the field; you can customize the color of it
 
 ***
 
