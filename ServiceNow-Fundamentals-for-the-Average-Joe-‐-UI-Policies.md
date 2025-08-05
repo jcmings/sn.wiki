@@ -55,6 +55,10 @@ Calling particular attention to the options for the three dropdowns on the right
 
 I haven't really used this. But if you wanted to hide or show a related list depending on a UI Policy, this is where you'd set that up. The setup is pretty simple.
 
+### Reverse if false checkbox
+
+This checkbox on the UI Policy record will do exactly what its name implies. It's like opposite day. In our example above, if the condition is true, the **On hold reason** field is both visible and mandatory. If the condition is false, that field becomes invisible and optional. (We can't have an invisible, mandatory field, but that's besides the point here.) So if you're setting up **UI Policy Actions** and you don't want them to stick when the UI Policy condition is no longer true, make sure that checkbox is checked.
+
 ## To script or not to script
 
 It's generally advisable to use the UI Policy Actions rather than scripting. But sometimes you may need to script, if you have a complex condition or need to manipulate the form in a way that a UI Policy Action cannot. 
@@ -64,6 +68,8 @@ One example of this is hiding an entire section of the form on a condition. Usin
 Another example is hiding a field but keeping its "space" on the form. In the screenshot below, the **Impact** field is invisible. On the left, we "delete" its space, but on the right, we have whitespace where it should be. We can use the `setDisplay()` and `setVisible()` methods to achieve these results.
 
 ![image](https://github.com/user-attachments/assets/7624bf4e-4e5f-4a3b-950f-cb66bd051d26)
+
+I'll note that if you decide to script, make sure you populate the **Execute if false** box with the opposite conditions. So if you set something to false in the **True** box, make sure you set it to true in the **False** box. Not confusing at all... right?
  
 ### My favorite script methods
 
