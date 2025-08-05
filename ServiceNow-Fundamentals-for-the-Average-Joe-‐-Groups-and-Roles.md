@@ -103,4 +103,4 @@ Not to get too in-depth... but some **flows** in **Flow Designer** run as **Syst
 
 ***
 
-> Next post in series: TBD! In the meantime, check out one of my more [advanced posts](https://github.com/jcmings/sn/wiki/My-favorite-SNUtils-slashcommands).
+> Next post in series: [UI Policies](https://github.com/jcmings/sn/wiki/ServiceNow-Fundamentals-for-the-Average-Joe-%E2%80%90-UI-Policies)
