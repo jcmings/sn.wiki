@@ -4,7 +4,7 @@
 
 # UI Policies
 
-UI Policies are controls we can set up to adjust fields (or even sections) on a form. We can use conditions to control whether or not a field is visible, editable, or mandatory. UI policies are technically client scripts -- meaning they fire on your browser locally (unlike server scripts, which fire when a change is committed to the database). 
+UI Policies are controls we can set up to adjust fields (or even sections) on a form. We can use conditions to control whether or not a field is visible, editable, or mandatory. UI policies are technically client scripts -- meaning they fire on your browser locally (unlike server scripts, which fire when a change is committed to the database). They also technically fire *after* Client Scripts, and when there's conflicting logic, the UI Policy wins out. [This docs page](https://developer.servicenow.com/dev.do#!/learn/learning-plans/xanadu/new_to_servicenow/app_store_learnv2_scripting_xanadu_client_scripts_vs_ui_policies) provides an explanation of the difference.
 
 ## What's an example?
 
@@ -55,7 +55,7 @@ Calling particular attention to the options for the three dropdowns on the right
 
 I haven't really used this. But if you wanted to hide or show a related list depending on a UI Policy, this is where you'd set that up. The setup is pretty simple.
 
-## When to script vs using UI Policy Actions
+## To script or not to script
 
 It's generally advisable to use the UI Policy Actions rather than scripting. But sometimes you may need to script, if you have a complex condition or need to manipulate the form in a way that a UI Policy Action cannot. 
 
@@ -65,6 +65,20 @@ Another example is hiding a field but keeping its "space" on the form. In the sc
 
 ![image](https://github.com/user-attachments/assets/7624bf4e-4e5f-4a3b-950f-cb66bd051d26)
  
+### My favorite script methods
+
+These are a few of my favorite scripting methods. Most of them are self-explanatory. I've added details for a few of them. Remember, you can type these into your code editor in ServiceNow to see exactly what parameters you need! (These all have an implied `g_form.` prefix.)
+
+* `setSectionDisplay()`
+* `getSectionNames()` --> use this (either in an `alert()` or a `console.log()` to find out the technical names of your sections, to use the above method
+* `setReadOnly()`
+* `setMandatory()`
+* `setVisible()`
+* `setDisplay()`
+* `setLabelOf()`
+* `addErrorMessage()`
+* `addInfoMessage()`
+* `showFieldMsg()`
 
 ***
 
