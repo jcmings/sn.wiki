@@ -3,3 +3,8 @@
 ***
 
 # Groups and Roles
+
+
+***
+
+> Next post in series: TBD! In the meantime, check out one of my more [advanced posts](https://github.com/jcmings/sn/wiki/My-favorite-SNUtils-slashcommands).
