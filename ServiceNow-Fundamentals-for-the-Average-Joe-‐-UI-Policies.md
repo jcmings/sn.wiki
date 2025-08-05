@@ -35,10 +35,36 @@ In the OOTB UI Policy, we aren't running scripts. We're controlling everything w
 
 ![image](https://github.com/user-attachments/assets/d7ecd738-11d0-4468-be55-1ce6c1ab9ab1)
 
-Here, we can specify if we want to run the UI Policy in all UI types -- whether that's Desktop, Mobile/Portal, or both ("All"). We also can script our logic for what we want to happen when the UI Policy condition (State is On Hold** is met. Similarly, we'll script what the default should be in the **Execute if false** box.
+Here, we can specify if we want to run the UI Policy in all UI types -- whether that's Desktop, Mobile/Portal, or both ("All"). We also can script our logic for what we want to happen when the UI Policy condition (State is On Hold** is met. Similarly, we'll script what the default should be in the **Execute if false** box. We'll touch on scripting in a little bit.
 
+### UI Policy Actions
 
+This is where the (low-code) magic happens. In the UI Policy Actions related list, we can define what we want to happen to a field when the UI Policy condition is met.
 
+![image](https://github.com/user-attachments/assets/78db65fe-2b09-45cd-957a-dad25ac6fb7b)
+
+If we click into that record, we'll see...
+
+![image](https://github.com/user-attachments/assets/4d2fda43-c2ce-49fe-b2f5-972484ce88b0)
+
+On this page, we select our field of choice -- in this case, **On hold reason**. We then determine what we want to happen to the other attributes of the field: do we want it to be mandatory, do we want it to be visible, do we want it to be read only, and should the field get cleared when the condition is met? I'll note that mandatory and read-only can conflict with one another, and that dictionary attributes of a field (on the `sys_dictionary` table) will override UI Policies. In other words, if when you create the field, you set it as mandatory, no UI Policy can override that.
+
+Calling particular attention to the options for the three dropdowns on the right: True, False, Leave alone. These are critical to understand, especially when we have the **Reverse if false** checkbox checked on the UI Policy record. In this example, when the UI Policy condition is *not* met, the field is neither visible nor mandatory. The "True" flips to "False." When you're setting up UI Policies, make sure to take note of what's "Leave alone" versus "True" and "False."
+
+### UI Policy Related List Actions
+
+I haven't really used this. But if you wanted to hide or show a related list depending on a UI Policy, this is where you'd set that up. The setup is pretty simple.
+
+## When to script vs using UI Policy Actions
+
+It's generally advisable to use the UI Policy Actions rather than scripting. But sometimes you may need to script, if you have a complex condition or need to manipulate the form in a way that a UI Policy Action cannot. 
+
+One example of this is hiding an entire section of the form on a condition. Using the code `g_form.setSectionDisplay('section_name', false)`, you can hide an entire section and its fields.
+
+Another example is hiding a field but keeping its "space" on the form. In the screenshot below, the **Impact** field is invisible. On the left, we "delete" its space, but on the right, we have whitespace where it should be. We can use the `setDisplay()` and `setVisible()` methods to achieve these results.
+
+![image](https://github.com/user-attachments/assets/7624bf4e-4e5f-4a3b-950f-cb66bd051d26)
+ 
 
 ***
 
