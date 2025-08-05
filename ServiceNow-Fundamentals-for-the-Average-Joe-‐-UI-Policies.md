@@ -35,7 +35,7 @@ In the OOTB UI Policy, we aren't running scripts. We're controlling everything w
 
 ![image](https://github.com/user-attachments/assets/d7ecd738-11d0-4468-be55-1ce6c1ab9ab1)
 
-Here, we can specify if we want to run the UI Policy in all UI types -- whether that's Desktop, Mobile/Portal, or both ("All"). We also can script our logic for what we want to happen when the UI Policy condition (State is On Hold** is met. Similarly, we'll script what the default should be in the **Execute if false** box. We'll touch on scripting in a little bit.
+Here, we can specify if we want to run the UI Policy in all UI types -- whether that's Desktop, Mobile/Portal, or both ("All"). We also can script our logic for what we want to happen when the UI Policy condition (**State is On Hold** is met. Similarly, we'll script what the default should be in the **Execute if false** box. We'll touch on scripting in a little bit.
 
 ### UI Policy Actions
 
