@@ -22,6 +22,6 @@ There are a few different components to a REST message. These include:
 
 Here's an example with the first two:
 
-instance.service-now.com/now/nav/ui/classic/params/**target/incident_list**.do?sysparm_query=**state=1**&sysparm_first_row=1
+> instance.service-now.com/now/nav/ui/classic/params/**target/incident_list**.do?sysparm_query=**state=1**&sysparm_first_row=1
 
 **target/incident_list** is the path parameter and **state=1** is an example of a query parameter here.
