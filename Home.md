@@ -47,3 +47,4 @@ In this series, I'll introduce you to ServiceNow and provide an easy-to-understa
 **Upcoming beginner series posts**
 * Record producers and catalog items
 * Guided Tours
+* TBD
