@@ -28,3 +28,11 @@ var toBeSysId = $scope.data._generatedItemGUID;
 // toBeSysId = 2943522053f9121036a838f0a0490e78
 // You can query the sys_attachment table's `table_name` and `table_sys_id` fields that match the above to find the attachments uploaded. 
 ```
+
+## Update 10/29/2025 
+
+According to [ServiceNow documentation](https://www.servicenow.com/docs/bundle/zurich-servicenow-platform/page/product/service-catalog-management/concept/c_PopulatingRecordData.html), this line of code can get you the sys_id immediately **after** the page is submitted
+
+`RP.getParameterValue('sysparm_id')`
+
+The page also suggests that you can use `current.FIELD` to get the current value -- unsure if this applies to `sys_id` though.
