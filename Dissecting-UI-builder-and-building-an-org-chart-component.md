@@ -10,7 +10,8 @@ Just like I said before, these are the _widgets_ in the workspace view. They can
 
 Helpful tip and rip from the docs: you can clear the UI builder cache if you are running into issues:
 
-![Clear UI builder cache](ttps://github.com/user-attachments/assets/b20a5d4c-e6fb-4dfd-bb9c-296b8eed0eb0)
+![Clear UI builder cache]("https://github.com/user-attachments/assets/b20a5d4c-e6fb-4dfd-bb9c-296b8eed0eb0")
+
 
 ### How you get data
 
