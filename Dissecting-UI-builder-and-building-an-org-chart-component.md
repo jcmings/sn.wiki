@@ -16,9 +16,21 @@ Helpful tip and rip from the docs: you can clear the UI builder cache if you are
 
 You can enter data manually ("**Static**"), use a script ("**Script**"), or have data respond dynamically ("**Dynamic data binding**").
 
+### Types of data binding (re: dynamic data binding)
+
+* **Context**: comes from the URL -- like the table or sys_id
+* **Data resource**: comes from the database, like a GlideRecord script would
+* **Component**: establishes relationships between components, like if you have a List menu and a List and wanted the titles to match
+* **Client state parameter**: these are basically page-level variables that you can connect to
 
 
+## Styling
 
+Per the docs, it's recommended to add styling to the wrapper/container of the component, rather than the component directly.
+
+### Event handling
+
+In the **Events** tab of the component, you can respond to actions. For example, clicking a button to open a popup would be setup here.
 
 
 
