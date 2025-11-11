@@ -34,5 +34,14 @@ Per the docs, it's recommended to add styling to the wrapper/container of the co
 In the **Events** tab of the component, you can respond to actions. For example, clicking a button to open a popup would be setup here.
 
 
+# The build of an org chart
+
+Step one is to create a new tab (after creating a variant). To do this, I went into my variant and found the **Main tab** section and clicked **New Tab**
+
+![New tab](https://github.com/user-attachments/assets/cc36892b-098a-4d54-b8a0-168680df816d)
+
+To position it next to the **Details tab**, I clicked on **Main tab** on the far left of my screen and then dragged the tab underneath **Details**.
+
+![Rearranging tabs](https://github.com/user-attachments/assets/f9ed6d65-9f93-4ab2-ba8b-8e495840820b)
 
 
