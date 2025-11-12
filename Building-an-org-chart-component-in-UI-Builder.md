@@ -6,7 +6,7 @@ I started out today by figuring out how the **Node Map** component worked. This 
 
 To start out, I drew out my hierarchy on a piece of paper. This looked like a standard family tree. Each person, in sequential order, was marked with a number. This number is representative of the node number, which will come into play below.
 
-In the below screenshot, my nodes are my people, and my edge items are, for all intents and purposes, the lines between.
+In the below screenshot, my nodes are my people, and my edge items are, for all intents and purposes, the lines between. (Ignore the pink circle around Bud.)
 
 ![Static node mapping](https://github.com/user-attachments/assets/08ab374d-a58e-4673-a9bb-04343192142b)
 
