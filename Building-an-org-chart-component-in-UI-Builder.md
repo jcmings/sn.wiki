@@ -8,7 +8,9 @@ To start out, I drew out my hierarchy on a piece of paper. This looked like a st
 
 In the below screenshot, my nodes are my people, and my edge items are, for all intents and purposes, the lines between. (Ignore the pink circle around Bud.)
 
-![Static node mapping](https://github.com/user-attachments/assets/08ab374d-a58e-4673-a9bb-04343192142b)
+![Static node mapping](https://github.com/user-attachments/assets/226dd3b5-2c35-4118-a194-908c74bbceb3)
+
+
 
 ## The code powering this
 
