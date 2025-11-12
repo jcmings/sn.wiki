@@ -14,7 +14,8 @@ Each node has a unique ID, which in my case will be values like `n1` or `n2`.
 
 ## Node code
 
-```[
+```
+[
   {
     "id": "n1",
     "viewData": {
@@ -58,11 +59,13 @@ Each node has a unique ID, which in my case will be values like `n1` or `n2`.
       "secondaryLabel": "Alejandro"
     }
   }
-]```
+]
+```
 
 ## Edge code
 
-```[
+```
+[
   {
     "id": "e1",
     "sourceId": "n1",
@@ -93,7 +96,8 @@ Each node has a unique ID, which in my case will be values like `n1` or `n2`.
     "targetId": "n6",
     "label": "Abel to Alejandro"
   }
-]```
+]
+```
 
 
 
