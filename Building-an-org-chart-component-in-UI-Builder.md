@@ -66,6 +66,8 @@ Each node has a unique ID, which in my case will be values like `n1` or `n2` (re
 
 ## Edge code
 
+Here, each edge has its own unique ID, `e1` and so on. There is also a `sourceId`, which corresponds to the parent node number, and a `targetId`, which also corresponds to the child node number. I've also added `label` to help myself visualize the connection.
+
 ```
 [
   {
