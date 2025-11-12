@@ -4,13 +4,15 @@ I have always resisted UI Builder, but resist I can no more. In this post I'll e
 
 I started out today by figuring out how the **Node Map** component worked. This took hours. I eventually ended up with a **Node Map** component with zero preset. This allowed me to understand **Node items** and **Edge items**. **Node items** are the objects and **Edge items** are the connections between the objects (nodes).
 
-In the screenshot, my nodes are my people, and my edge items are, for all intents and purposes, the lines between.
+To start out, I drew out my hierarchy on a piece of paper. This looked like a standard family tree. Each person, in sequential order, was marked with a number. This number is representative of the node number, which will come into play below.
+
+In the below screenshot, my nodes are my people, and my edge items are, for all intents and purposes, the lines between.
 
 ![Static node mapping](https://github.com/user-attachments/assets/08ab374d-a58e-4673-a9bb-04343192142b)
 
-## The static code powering this
+## The code powering this
 
-Each node has a unique ID, which in my case will be values like `n1` or `n2`.
+Each node has a unique ID, which in my case will be values like `n1` or `n2`. This will become relevant for both the **node** and **edge** code, because we'll use that unique identifier with `sourceID` and `targetID` in the **edge** code -- basically to draw the line between nodes.
 
 ## Node code
 
