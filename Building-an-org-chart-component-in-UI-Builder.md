@@ -111,8 +111,11 @@ That chart isn't super pretty to start with. It isn't super intuitive to change 
 ![Cleaner, prettier org chart](https://github.com/user-attachments/assets/b686680a-2682-4116-853b-fce5a3d3b901)
 
 To make these tweaks, I did the following:
-*  test
-** test
+* Added an `image` property to the JSON tags of the node code, and linked images I uploaded into the **Images `[db_image]`** table
+* Changed the **Edges type** to **Joints arrow**
+* Checked the box to **Hide edge arrows**
+* Changed the **Label position** in the **Nodes style** options to **End**
+* Similarly in the **Nodes style** options, I updated the **Width** and **Height** to the **Auto** options (respectively)
 
 
 
