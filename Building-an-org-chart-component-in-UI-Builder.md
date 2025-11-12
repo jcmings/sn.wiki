@@ -1,12 +1,99 @@
 I have always resisted UI Builder, but resist I can no more. In this post I'll explain what I've learned while building out an org chart component on a workspace in UI Builder. I'm going to be using the [Node Map component](https://www.servicenow.com/community/next-experience-articles/ui-builder-component-node-map/ta-p/2395910) as my starter.
 
+# Figuring out how Node Maps work
+
 I started out today by figuring out how the **Node Map** component worked. This took hours. I eventually ended up with a **Node Map** component with zero preset. This allowed me to understand **Node items** and **Edge items**. **Node items** are the objects and **Edge items** are the connections between the objects (nodes).
 
 In the screenshot, my nodes are my people, and my edge items are, for all intents and purposes, the lines between.
 
 ![Static node mapping](https://github.com/user-attachments/assets/08ab374d-a58e-4673-a9bb-04343192142b)
 
+## The static code powering this
 
+I'm viewing my data as JSON here.
+
+## Node code
+
+`[
+  {
+    "id": "n1",
+    "viewData": {
+      "primaryLabel": "Bud Richman",
+      "secondaryLabel": "BudTitle",
+      "status": "pink"
+    }
+  },
+  {
+    "id": "n2",
+    "viewData": {
+      "primaryLabel": "Abraham Lincoln",
+      "secondaryLabel": "AbeTitle"
+    }
+  },
+  {
+    "id": "n3",
+    "viewData": {
+      "primaryLabel": "Alejandra Prenatt",
+      "secondaryLabel": "AlejndaTitle"
+    }
+  },
+  {
+    "id": "n4",
+    "viewData": {
+      "primaryLabel": "Abel Tuter",
+      "secondaryLabel": "AbelTitle"
+    }
+  },
+  {
+    "id": "n5",
+    "viewData": {
+      "primaryLabel": "Adela Cervantsz",
+      "secondaryLabel": "AdelaTitle"
+    }
+  },
+  {
+    "id": "n6",
+    "viewData": {
+      "primaryLabel": "Alejandro Mascall",
+      "secondaryLabel": "Alejandro"
+    }
+  }
+]`
+
+## Edge code
+
+`[
+  {
+    "id": "e1",
+    "sourceId": "n1",
+    "targetId": "n2",
+    "label": "Bud to Abel"
+  },
+  {
+    "id": "e2",
+    "sourceId": "n1",
+    "targetId": "n3",
+    "label": "Bud to Alejandra"
+  },
+  {
+    "id": "e3",
+    "sourceId": "n2",
+    "targetId": "n4",
+    "label": "Abe to Abel"
+  },
+  {
+    "id": "e4",
+    "sourceId": "n2",
+    "targetId": "n5",
+    "label": "Abe to Adela"
+  },
+  {
+    "id": "e5",
+    "sourceId": "n4",
+    "targetId": "n6",
+    "label": "Abel to Alejandro"
+  }
+]`
 
 
 
