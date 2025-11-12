@@ -4,7 +4,7 @@ I have always resisted UI Builder, but resist I can no more. In this post I'll e
 
 I started out today by figuring out how the **Node Map** component worked. This took hours. I eventually ended up with a **Node Map** component with zero preset. This allowed me to understand **Node items** and **Edge items**. **Node items** are the objects and **Edge items** are the connections between the objects (nodes).
 
-To start out, I drew out my hierarchy on a piece of paper. This looked like a standard family tree. Each person, in sequential order, was marked with a number. This number is representative of the node number, which will come into play below.
+To start out, I drew out my hierarchy on a piece of paper. This looked like a standard family tree. Each person, in sequential order, was marked with a number. This number is representative of the node number, which will come into play below. To save yourself some trouble in the future, maybe try picking names that don't all start with A.
 
 In the below screenshot, my nodes are my people, and my edge items are, for all intents and purposes, the lines between. (Ignore the pink circle around Bud.)
 
