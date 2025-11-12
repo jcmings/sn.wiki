@@ -106,7 +106,13 @@ Here, each edge has its own unique ID, `e1` and so on. There is also a `sourceId
 
 ## Figuring out styling
 
-That chart isn't super pretty. I want to see each user represented as a box, with an avatar and their information. The lines will hit the boxes, and not the middle of someone's job title.
+That chart isn't super pretty to start with. It isn't super intuitive to change how everything looks -- and especially less so to modify the **Node view macroponent** into something like a contact card. With that said, with a few configurations, we can make the diagram look much cleaner:
+
+![Cleaner, prettier org chart](https://github.com/user-attachments/assets/b686680a-2682-4116-853b-fce5a3d3b901)
+
+To make these tweaks, I did the following:
+*  test
+** test
 
 
 
