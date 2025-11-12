@@ -15,7 +15,7 @@ In the below screenshot, my nodes are my people, and my edge items are, for all 
 
 Each node has a unique ID, which in my case will be values like `n1` or `n2` (recall the numbers I assigned to people above). This is relevant for both the **node** and **edge** code, because that number will represent each node in the **node** code, and we'll also use it as a value against `sourceID` and `targetID` in the **edge** code -- basically to draw the line between nodes.
 
-## Node code
+### Node code
 
 ```
 [
@@ -65,7 +65,7 @@ Each node has a unique ID, which in my case will be values like `n1` or `n2` (re
 ]
 ```
 
-## Edge code
+### Edge code
 
 Here, each edge has its own unique ID, `e1` and so on. There is also a `sourceId`, which corresponds to the parent node number, and a `targetId`, which also corresponds to the child node number. I've also added `label` to help myself visualize the connection.
 
@@ -104,8 +104,9 @@ Here, each edge has its own unique ID, `e1` and so on. There is also a `sourceId
 ]
 ```
 
+## Figuring out styling
 
-
+That chart isn't super pretty. I want to see each user represented as a box, with an avatar and their information. The lines will hit the boxes, and not the middle of someone's job title.
 
 
 
