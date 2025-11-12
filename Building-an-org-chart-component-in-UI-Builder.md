@@ -12,7 +12,7 @@ In the below screenshot, my nodes are my people, and my edge items are, for all 
 
 ## The code powering this
 
-Each node has a unique ID, which in my case will be values like `n1` or `n2`. This will become relevant for both the **node** and **edge** code, because we'll use that unique identifier with `sourceID` and `targetID` in the **edge** code -- basically to draw the line between nodes.
+Each node has a unique ID, which in my case will be values like `n1` or `n2` (recall the numbers I assigned to people above). This is relevant for both the **node** and **edge** code, because that number will represent each node in the **node** code, and we'll also use it as a value against `sourceID` and `targetID` in the **edge** code -- basically to draw the line between nodes.
 
 ## Node code
 
