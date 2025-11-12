@@ -125,5 +125,7 @@ Check it out:
 
 ![Pop-up modal to add to org chart](https://github.com/user-attachments/assets/d31c2de3-78ae-406d-b6d6-204f09cef330)
 
+This screenshot shows the success message, the user (myself) added, as well as the original button I clicked to open that modal.
 
+![Page overview after updating org chart](https://github.com/user-attachments/assets/0f82d12d-d399-45a0-bc56-5fc7e49b5139)
 
