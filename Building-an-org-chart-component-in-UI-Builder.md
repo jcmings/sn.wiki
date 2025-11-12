@@ -10,11 +10,11 @@ In the screenshot, my nodes are my people, and my edge items are, for all intent
 
 ## The static code powering this
 
-I'm viewing my data as JSON here.
+Each node has a unique ID, which in my case will be values like `n1` or `n2`.
 
 ## Node code
 
-`[
+```[
   {
     "id": "n1",
     "viewData": {
@@ -58,11 +58,11 @@ I'm viewing my data as JSON here.
       "secondaryLabel": "Alejandro"
     }
   }
-]`
+]```
 
 ## Edge code
 
-`[
+```[
   {
     "id": "e1",
     "sourceId": "n1",
@@ -93,7 +93,7 @@ I'm viewing my data as JSON here.
     "targetId": "n6",
     "label": "Abel to Alejandro"
   }
-]`
+]```
 
 
 
