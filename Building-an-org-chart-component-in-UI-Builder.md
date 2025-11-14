@@ -144,9 +144,12 @@ When you add a new user, it truly does write to the **User `[sys_user]`** table.
 ![New user success message](https://github.com/user-attachments/assets/5225c319-09e1-47db-ac06-8428bb2163ed)
 
 To accomplish the new user thing, here's what I did:
-1. I created a Data Resource called "Create User Record"
-2. I added events to the data resource, relying on the trigger **Operation Succeeded**; the events will log the new sys_id to the console (which I can probably remove, but have kept it for now), and then set a client parameter with the sys_id, and then call a client script (which displays the alert)
-3. I added a (conditional: new employee) event to my "Add to Org Chart button" that executes this data resource, and passes in the user's values
+1. I created a "Create Record" Data Resource and named it "Create User Record"
+2. I added events to the data resource, relying on the trigger **Operation Succeeded**:
+    1. The first event logs the new sys_id to the console (which can be removed, but is kept for now),
+    2. The second event sets a client parameter with the sys_id, and 
+    3. The third event calls a client script to display the alert
+3. I added a (conditional: new employee) event to my "Add to Org Chart button" that executes this "Create User Record" data resource
 
 Here's what my alert client script looks like:
 ```
