@@ -153,7 +153,9 @@ I was able to get a step closer to achieving this by setting a **client state pa
 
 ![Setting a client state parameter via an event](https://github.com/user-attachments/assets/a3680ff8-2268-474d-a2da-b250d3bb0774)
 
-Just to think through some of the rem
+Some of the remaining steps include:
+* Using my client state parameter, looking up the reports of the caller
+* Somehow setting the node/edge scripts based on that value (I believe this would have to be a script, which I have a starter for thanks to [this Community post](https://www.servicenow.com/community/next-experience-articles/visualizing-record-relationships-in-servicenow-using-node-map/ta-p/3366667)
 
 ## Field validation
 
@@ -181,3 +183,8 @@ I don't know if it's possible to combine multiple **Set client state parameter**
 
 **Where I could improve this:** Reducing what I can...
 
+
+# Helpful resources
+
+* [How to create a record (and immediately retrieve it) in UIB](https://www.servicenow.com/community/next-experience-articles/how-to-create-a-record-and-immediately-retrieve-it-in-uib/ta-p/2571526)](https://www.servicenow.com/community/next-experience-articles/how-to-create-a-record-and-immediately-retrieve-it-in-uib/ta-p/2571526)
+* [Visualizing Record Relationships in ServiceNow Using Node Map](https://www.servicenow.com/community/next-experience-articles/visualizing-record-relationships-in-servicenow-using-node-map/ta-p/3366667)](https://www.servicenow.com/community/next-experience-articles/visualizing-record-relationships-in-servicenow-using-node-map/ta-p/3366667)
