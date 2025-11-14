@@ -147,7 +147,7 @@ To accomplish the new user thing, here's what I did:
 1. I created a "Create Record" Data Resource and named it "Create User Record"
 2. I added events to the data resource, relying on the trigger **Operation Succeeded**:
     1. The first event logs the new sys_id to the console (which can be removed, but is kept for now),
-    2. The second event sets a client parameter with the sys_id, and 
+    2. The second event sets a client parameter with the sys_id (retrieved from `event.payload.data.output.data.GlideRecord_Mutation.insert_sys_user.sys_id.value`, which I found in the console), and 
     3. The third event calls a client script to display the alert
 3. I added a (conditional: new employee) event to my "Add to Org Chart button" that executes this "Create User Record" data resource
 
