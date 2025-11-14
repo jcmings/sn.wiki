@@ -181,7 +181,16 @@ function handler({api, event, helpers, imports}) {
 
 # Future enhancements
 
-This is not perfect. It's very much static, meaning that it doesn't respond to changes in the Caller on the record, and a lot of what's happening must follow a very specific demo script. Here are a few things I'd work on if I had more time:
+This is not perfect. It's very much static, meaning that it doesn't respond to changes in the Caller on the record, and a lot of what's happening must follow a very specific demo script. Below are a few things I'd work on if I had more time.
+
+**Open questions** 
+* If I were to make the create user record dynamic, do I need to set up empty client state parameters to capture the inputs? I can't seem to bind to my component.
+* It looks like there's a new operator called "is in hierarchy" ... would that be used?
+* Is there a more efficient way to assess multiple selections being made? Specifically with things like select boxes -- can we quickly check if both boxes are occupied, without having to update a client state parameter via an event for each?
+* How difficult is it to update the node style macroponent? 
+
+ 
+
 
 ## Making this more dynamic
 
@@ -233,6 +242,6 @@ My requirement hoped for the org chart to be displayed with each user in a box w
 
 # Helpful resources
 
-* [How to create a record (and immediately retrieve it) in UIB](https://www.servicenow.com/community/next-experience-articles/how-to-create-a-record-and-immediately-retrieve-it-in-uib/ta-p/2571526)](https://www.servicenow.com/community/next-experience-articles/how-to-create-a-record-and-immediately-retrieve-it-in-uib/ta-p/2571526)
-* [Visualizing Record Relationships in ServiceNow Using Node Map](https://www.servicenow.com/community/next-experience-articles/visualizing-record-relationships-in-servicenow-using-node-map/ta-p/3366667)](https://www.servicenow.com/community/next-experience-articles/visualizing-record-relationships-in-servicenow-using-node-map/ta-p/3366667)
-* [UI Builder || Alert messages on custom pages](https://www.servicenow.com/community/next-experience-articles/ui-builder-alert-messages-on-custom-pages/ta-p/2331903)](https://www.servicenow.com/community/next-experience-articles/ui-builder-alert-messages-on-custom-pages/ta-p/2331903)
+* [How to create a record (and immediately retrieve it) in UIB](https://www.servicenow.com/community/next-experience-articles/how-to-create-a-record-and-immediately-retrieve-it-in-uib/ta-p/2571526)]
+* [Visualizing Record Relationships in ServiceNow Using Node Map](https://www.servicenow.com/community/next-experience-articles/visualizing-record-relationships-in-servicenow-using-node-map/ta-p/3366667)
+* [UI Builder || Alert messages on custom pages](https://www.servicenow.com/community/next-experience-articles/ui-builder-alert-messages-on-custom-pages/ta-p/2331903)
