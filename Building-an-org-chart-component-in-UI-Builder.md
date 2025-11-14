@@ -139,9 +139,49 @@ Now, when you click the button to **Update Org Chart**, you'll see other options
 
 I also added field validation (sorta -- see the section on **Field validation** below for more details). So now, you'll need to input values in the boxes before you can click the **Add to Org Chart** button.
 
-When you add a new user, it truly does write to the **User `[sys_user]`** table. I did this by following a guide. I also 
+When you add a new user, it truly does write to the **User `[sys_user]`** table. We see a success message displayed and a link to the newly-created user's record, as indicated in the screenshot below. It also adds the user to the org chart (but see the section **Making the button and its response more dynamic** below for more details). 
 
-The button also adds the new employee to the org chart, but there's a few strings attached. See the section **Making the button and its response more dynamic** below for more details.
+![New user success message](https://github.com/user-attachments/assets/5225c319-09e1-47db-ac06-8428bb2163ed)
+
+To accomplish the new user thing, here's what I did:
+1. I created a Data Resource called "Create User Record"
+2. I added events to the data resource, relying on the trigger **Operation Succeeded**; the events will log the new sys_id to the console (which I can probably remove, but have kept it for now), and then set a client parameter with the sys_id, and then call a client script (which displays the alert)
+3. I added a (conditional: new employee) event to my "Add to Org Chart button" that executes this data resource, and passes in the user's values
+
+Here's what my alert client script looks like:
+```
+/**
+* @param {params} params
+* @param {api} params.api
+* @param {any} params.event
+* @param {any} params.imports
+* @param {ApiHelpers} params.helpers
+*/
+function handler({api, event, helpers, imports}) {
+
+    var userSysId = api.state.newUserSysId;
+    console.log('user sys_id is ' + userSysId);
+    var url = "https://dev301688.service-now.com/nav_to.do?uri=sys_user.do?sys_id=" + userSysId;
+    console.log('After url: ' + url);
+
+    api.emit("NOW_UXF_PAGE#ADD_NOTIFICATIONS", {
+        items: [
+          {
+            id: "alertSuccess",
+            status: "positive",
+            content: "Success! The user has been created and added to the org chart. ",
+            action: {
+              type: "dismiss"
+            },
+            textLinkProps: {
+              label: "View the user's record here.",
+              href: url
+            }
+          }
+        ]
+    });
+}
+```
 
 # Future enhancements
 
