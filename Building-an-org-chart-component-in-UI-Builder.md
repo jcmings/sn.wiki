@@ -245,3 +245,4 @@ My requirement hoped for the org chart to be displayed with each user in a box w
 * [How to create a record (and immediately retrieve it) in UIB](https://www.servicenow.com/community/next-experience-articles/how-to-create-a-record-and-immediately-retrieve-it-in-uib/ta-p/2571526)]
 * [Visualizing Record Relationships in ServiceNow Using Node Map](https://www.servicenow.com/community/next-experience-articles/visualizing-record-relationships-in-servicenow-using-node-map/ta-p/3366667)
 * [UI Builder || Alert messages on custom pages](https://www.servicenow.com/community/next-experience-articles/ui-builder-alert-messages-on-custom-pages/ta-p/2331903)
+* [Node map | Horizon Design System](https://horizon.servicenow.com/workspace/components/sn-node-map#overview)
