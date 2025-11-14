@@ -131,13 +131,15 @@ This screenshot shows the success message, the user (myself) added, as well as t
 
 ## Iterating 
 
-I've made a few changes since the last update (which doesn't mean anything to you, dear reader, but trust me, it's been a while). To start, I made an adjustment to my modal. I added the ability to _either_ create a new user, or use an existing one.
+I've made a few changes since the words right above this (which doesn't mean anything to you, dear reader, but trust me, it's been a while). To start, I made an adjustment to my modal. I added the ability to _either_ create a new user, or use an existing one.
 
 Now, when you click the button to **Update Org Chart**, you'll see other options in the modal. The values will conditionally hide or display.
 
 ![Updated pop-up](https://github.com/user-attachments/assets/9bc57193-2cad-4380-9a32-a2b3627d0f36)
 
-I also added field validation (sorta -- see the section on **Future enhancements to make** for more details).
+I also added field validation (sorta -- see the section on **Field validation** below for more details).
+
+When you add a new user, it truly does write to the **User `[sys_user]`** table. And I'm able to get that new user's sys_id as well. It will also add this user to the org chart, but there's a few strings attached. See the section **Making the button and its response more dynamic** below for more details. 
 
 # Future enhancements
 
@@ -182,6 +184,12 @@ So for demo purposes, I must showcase the existing employee portion first, becau
 I don't know if it's possible to combine multiple **Set client state parameter** events, but I'd like to do so if I could. I have a distinct node and edge scenario for each selection option (new/existing employee). I also have two conditional alert notifications. Additionally, I reset client parameters after the button is clicked (re-disabling the button, and clearing the new/existing selection). I think this has to be kept though.
 
 **Where I could improve this:** Reducing what I can...
+
+## Changing the styling
+
+My requirement hoped for the org chart to be displayed with each user in a box with additional fields. To change this, I'd need to modify the **Node view macroponent** with my custom styling. But that's a little too complex for me at this time.
+
+**Where I could improve this:** Updating the macroponent/creating a new one to display the extra information and in the requested style.
 
 
 # Helpful resources
