@@ -171,5 +171,13 @@ For instance, no matter who you select in the "add existing employee" box, Jacks
 
 Similarly, the "add new employee" boxes do not actually respond to what's inputted. It will always add **John Smith** with the position **Sales Agent**. This would be slightly easier to do, as my **Create User Record** execution (and event in my button) can pull from those inputs. **However**, this doesn't solve the problem of transforming this information and inserting it into node/edge scripts.
 
-So for demo purposes, I must showcase the existing employee portion first, because it adds Jackson to the org chart. The new employee, John, can be added afterwards -- but the node/edge scripts rely on Jackson already being there. If we did the new employee portion first, we'd see both Jackson and John appear together, which wouldn't make sense.
+So for demo purposes, I must showcase the existing employee portion first, because it adds Jackson to the org chart. The new employee, John, can be added afterwards -- but the node/edge scripts rely on Jackson already being there. If we did the new employee portion first, we'd see both Jackson and John appear together, which wouldn't make sense. While my events are conditional based on the new/existing employee selection, the order of the demo is important.
+
+**Where I could improve this:** It all comes back to the dynamic data unfortunately. I don't know how else to get around this one.
+
+## Reducing my events (if possible)
+
+I don't know if it's possible to combine multiple **Set client state parameter** events, but I'd like to do so if I could. I have a distinct node and edge scenario for each selection option (new/existing employee). I also have two conditional alert notifications. Additionally, I reset client parameters after the button is clicked (re-disabling the button, and clearing the new/existing selection). I think this has to be kept though.
+
+**Where I could improve this:** Reducing what I can...
 
