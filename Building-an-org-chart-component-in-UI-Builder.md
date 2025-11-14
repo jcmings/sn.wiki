@@ -119,7 +119,7 @@ To make these tweaks, I did the following:
 * Changed the **Label position** in the **Nodes style** options to **End**
 * Similarly in the **Nodes style** options, I updated the **Width** and **Height** to the **Auto** options (respectively)
 
-At this point, it looks pretty good. I've also added an additional button, that displays at the top of the page, titled **Update Org Chart**. When this button is pressed, a modal will appear, where the user can select a manager and employee and update the node map. Because the data is currently dynamic, this updates a **client state parameter** to add the user to both the **node** and **edge** map scripts (the code for which has already been moved into a **client state parameter**).
+At this point, it looks pretty good. I've also added an additional button, that displays at the top of the page, titled **Update Org Chart**. When this button is pressed, a modal will appear, where the user can select a manager and employee and update the node map. Because the data is currently dynamic, this updates a **client state parameter** to add the user to both the **node** and **edge** map scripts (the code for which has already been moved into a **client state parameter**). It also calls an event to show an alert.
 
 Check it out:
 
