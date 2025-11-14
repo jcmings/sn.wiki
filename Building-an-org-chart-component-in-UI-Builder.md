@@ -143,8 +143,13 @@ I also added field validation (sorta -- see the section on **Future enhancements
 
 This is not perfect. It's very much static, meaning that it doesn't respond to changes in the Caller on the record, and a lot of what's happening must follow a very specific demo script. Here are a few things I'd work on if I had more time:
 
-* First of all, making this dynamic -- based on the caller. I was able to get a step closer by setting a **client state parameter** with the value of the caller's sys_id, after the successful retrieval of the looked up user by the server. This is crucial, because when the server script runs, it misses the user in the caller box (for whatever reason). Now, we're able to store that user's `sys_id` and retrieve it later. I was able to get this functioning via the **Events** tab of the data lookup:
+* First of all, making this dynamic -- based on the caller. I was able to get a step closer by setting a **client state parameter** with the value of the caller's sys_id, after the successful retrieval of the looked up user by the server. This is crucial, because when the server script runs, it misses the user in the caller box (for whatever reason). Now, we're able to store that user's `sys_id` and retrieve it later. I was able to get this functioning via the **Events** tab of the data lookup (see screenshot below). **What's missing here:
 
 ![Setting a client state parameter via an event](https://github.com/user-attachments/assets/a3680ff8-2268-474d-a2da-b250d3bb0774)
 
+| Month    | Savings |
+| -------- | ------- |
+| January  | $250    |
+| February | $80     |
+| March    | $420    |
 
