@@ -131,15 +131,15 @@ This screenshot shows the success message, the user (myself) added, as well as t
 
 ## Iterating 
 
-I've made a few changes since the words right above this (which doesn't mean anything to you, dear reader, but trust me, it's been a while). To start, I made an adjustment to my modal. I added the ability to _either_ create a new user, or use an existing one.
+I've made a few changes since the words right above this (which doesn't mean anything to you, dear reader, but trust me, it's been a while). To start, I made an adjustment to my modal. I added the ability to _either_ create a new user or use an existing one.
 
-Now, when you click the button to **Update Org Chart**, you'll see other options in the modal. The values will conditionally hide or display.
+Now, when you click the button to **Update Org Chart**, you'll see other options in the modal. The value selected will conditionally hide or display the subsequent input fields.
 
 ![Updated pop-up](https://github.com/user-attachments/assets/9bc57193-2cad-4380-9a32-a2b3627d0f36)
 
-I also added field validation (sorta -- see the section on **Field validation** below for more details).
+I also added field validation (sorta -- see the section on **Field validation** below for more details). So now, you'll need to input values in the boxes before you can click the **Add to Org Chart** button.
 
-When you add a new user, it truly does write to the **User `[sys_user]`** table. And I'm able to get that new user's sys_id as well. It will also add this user to the org chart, but there's a few strings attached. See the section **Making the button and its response more dynamic** below for more details. 
+When you add a new user, it truly does write to the **User `[sys_user]`** table. I'm able to get that new user's sys_id and store it in a client state parameter as well. The button also adds the new employee to the org chart, but there's a few strings attached. See the section **Making the button and its response more dynamic** below for more details.
 
 # Future enhancements
 
@@ -147,7 +147,7 @@ This is not perfect. It's very much static, meaning that it doesn't respond to c
 
 ## Making this more dynamic
 
-I obviously would like to have this functioning 100% dynamically -- meaning the entire org chart would respond to the caller. But in addition to just setting the nodes and edges, I'd have to re-work a lot of what's already been built -- since I built my modals in a static way. More on that later.
+I obviously would like to have this functioning 100% dynamically -- meaning the entire org chart would respond to the caller. But in addition to just setting the nodes and edges, I'd have to re-work a lot of what's already been built -- since I built my modals in a static way. That's detailed down below.
 
 ### Ways to make this more dynamic
 
@@ -158,6 +158,7 @@ I was able to get a step closer to achieving this by setting a **client state pa
 Some of the remaining steps include:
 * Using my client state parameter, looking up the reports of the caller
 * Somehow setting the node/edge scripts based on that value (I believe this would have to be a script, which I have a starter for thanks to [this Community post](https://www.servicenow.com/community/next-experience-articles/visualizing-record-relationships-in-servicenow-using-node-map/ta-p/3366667)
+* Updating the styling of the nodes
 
 ## Field validation
 
