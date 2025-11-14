@@ -153,19 +153,12 @@ To accomplish the new user thing, here's what I did:
 
 Here's what my alert client script looks like:
 ```
-/**
-* @param {params} params
-* @param {api} params.api
-* @param {any} params.event
-* @param {any} params.imports
-* @param {ApiHelpers} params.helpers
-*/
 function handler({api, event, helpers, imports}) {
 
     var userSysId = api.state.newUserSysId;
-    console.log('user sys_id is ' + userSysId);
-    var url = "https://dev301688.service-now.com/nav_to.do?uri=sys_user.do?sys_id=" + userSysId;
-    console.log('After url: ' + url);
+    //console.log('User sys_id is ' + userSysId);
+    var url = "https://***INSTANCE***.service-now.com/nav_to.do?uri=sys_user.do?sys_id=" + userSysId;
+    //console.log('After url: ' + url);
 
     api.emit("NOW_UXF_PAGE#ADD_NOTIFICATIONS", {
         items: [
