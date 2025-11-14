@@ -139,7 +139,9 @@ Now, when you click the button to **Update Org Chart**, you'll see other options
 
 I also added field validation (sorta -- see the section on **Field validation** below for more details). So now, you'll need to input values in the boxes before you can click the **Add to Org Chart** button.
 
-When you add a new user, it truly does write to the **User `[sys_user]`** table. I'm able to get that new user's sys_id and store it in a client state parameter as well. The button also adds the new employee to the org chart, but there's a few strings attached. See the section **Making the button and its response more dynamic** below for more details.
+When you add a new user, it truly does write to the **User `[sys_user]`** table. I did this by following a guide. I also 
+
+The button also adds the new employee to the org chart, but there's a few strings attached. See the section **Making the button and its response more dynamic** below for more details.
 
 # Future enhancements
 
