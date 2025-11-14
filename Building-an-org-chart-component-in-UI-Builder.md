@@ -143,13 +143,33 @@ I also added field validation (sorta -- see the section on **Future enhancements
 
 This is not perfect. It's very much static, meaning that it doesn't respond to changes in the Caller on the record, and a lot of what's happening must follow a very specific demo script. Here are a few things I'd work on if I had more time:
 
-* First of all, making this dynamic -- based on the caller. I was able to get a step closer by setting a **client state parameter** with the value of the caller's sys_id, after the successful retrieval of the looked up user by the server. This is crucial, because when the server script runs, it misses the user in the caller box (for whatever reason). Now, we're able to store that user's `sys_id` and retrieve it later. I was able to get this functioning via the **Events** tab of the data lookup (see screenshot below). **What's missing here:
+## Making this more dynamic
+
+I obviously would like to have this functioning 100% dynamically -- meaning the entire org chart would respond to the caller. But in addition to just setting the nodes and edges, I'd have to re-work a lot of what's already been built -- since I built my modals in a static way. More on that later.
+
+### Ways to make this more dynamic
+
+I was able to get a step closer to achieving this by setting a **client state parameter** with the value of the caller's sys_id, after the successful retrieval of the looked up user by the server. This is crucial, because when the server script runs, it misses the user in the caller box (for whatever reason). With this addition, we're able to store that user's `sys_id` and retrieve it later. I was able to get this functioning via the **Events** tab of the data lookup (see screenshot below). 
 
 ![Setting a client state parameter via an event](https://github.com/user-attachments/assets/a3680ff8-2268-474d-a2da-b250d3bb0774)
 
-| Month    | Savings |
-| -------- | ------- |
-| January  | $250    |
-| February | $80     |
-| March    | $420    |
+Just to think through some of the rem
+
+## Field validation
+
+In my pop-up, you'll notice that the **Add to Org Chart** button is disabled. I was able to achieve this by setting the component's disabled state based on a data bind -- in this case, I bound it to the client state parameter **btnAddToOrgChartDisabled**. By default, this parameter is set to **true**.
+
+When the user fills out the input fields, an event reverses the flag on that parameter. 
+
+**Where I could improve this:** Currently, the event is only tied to the _second_ (bottom-most) input/select field. So when we're creating a new employee, that's the position title, and when we're adding an existing user, that's the employee select box. I did this on the _second_ field because logically, you'd fill out the fields in order. But as it stands, you technically only need to fill out the second field, for either use case. 
+
+## Making the button and its response more dynamic
+
+My node scripts and edge scripts are static. They are stored on page load in a client state parameter, and after the "Add to Org Chart" button is clicked, the client state parameter gets updated to include the new value. The new values are hard coded.
+
+For instance, no matter who you select in the "add existing employee" box, Jackson will always be nested under Alejandra. To fix this, I'd need to grab the value selected in both the manager and employee boxes, and somehow transform this into script to insert into the node/edge scripts.
+
+Similarly, the "add new employee" boxes do not actually respond to what's inputted. It will always add **John Smith** with the position **Sales Agent**. This would be slightly easier to do, as my **Create User Record** execution (and event in my button) can pull from those inputs. **However**, this doesn't solve the problem of transforming this information and inserting it into node/edge scripts.
+
+So for demo purposes, I must showcase the existing employee portion first, because it adds Jackson to the org chart. The new employee, John, can be added afterwards -- but the node/edge scripts rely on Jackson already being there. If we did the new employee portion first, we'd see both Jackson and John appear together, which wouldn't make sense.
 
