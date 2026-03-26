@@ -1,4 +1,4 @@
-# If you're seeing this, this is outdated! My stuff has finally been moved to my website, [jcmings.com](https://jcmings.com). Same stuff, different place! Check it out.
+# If you're seeing this, this is outdated! My stuff has finally been moved to my website, [jcmings.com](https://jcmings.com). Same stuff (plus new stuff as of March 2026), different place! Check it out.
 
 ***
 
