@@ -1,3 +1,7 @@
+# If you're seeing this, this is outdated! My stuff has finally been moved to my website, [jcmings.com](https://jcmings.com). Same stuff, different place! Check it out.
+
+***
+
 # Welcome to my brain dump
 
 Welcome to my ServiceNow wiki page. Here, I'll post topics that I find interesting and want to spread awareness about. I'd encourage you to also check out my personal website at [jacksoncummings.com](https://jacksoncummings.com).
